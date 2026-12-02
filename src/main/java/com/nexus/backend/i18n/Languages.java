@@ -28,6 +28,7 @@ public final class Languages {
             Map.entry("notificaciones", Map.of("ca", "notificacions", "en", "notifications")),
             Map.entry("rutas", Map.of("ca", "rutes", "en", "learning-paths")),
             Map.entry("glosario", Map.of("ca", "glossari", "en", "glossary")),
+            Map.entry("rosco-del-commit", Map.of("ca", "rosco-del-commit", "en", "commit-wheel")),
             Map.entry("eventos", Map.of("ca", "esdeveniments", "en", "events")),
             Map.entry("guias", Map.of("ca", "guies", "en", "guides")),
             Map.entry("contacto", Map.of("ca", "contacte", "en", "contact")));
