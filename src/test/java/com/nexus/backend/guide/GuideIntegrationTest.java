@@ -137,6 +137,16 @@ class GuideIntegrationTest {
     }
 
     @Test
+    void theApiGuideLinksToTheLetterGameInEachLanguage() throws Exception {
+        mvc.perform(get("/api/guides/que-es-una-api"))
+                .andExpect(jsonPath("$.content").value(containsString("prueba [La C de commit](/la-c-de-commit): con la A, API")));
+        mvc.perform(get("/api/guides/que-es-una-api").header("Accept-Language", "ca"))
+                .andExpect(jsonPath("$.content").value(containsString("prova [La C de commit](/la-c-de-commit): amb la A, API")));
+        mvc.perform(get("/api/guides/que-es-una-api").header("Accept-Language", "en"))
+                .andExpect(jsonPath("$.content").value(containsString("try [C is for Commit](/la-c-de-commit): with A, API")));
+    }
+
+    @Test
     void theInterviewGuideUsesRespectfulWording() throws Exception {
         mvc.perform(get("/api/guides/como-preparar-tu-primera-entrevista-tecnica"))
                 .andExpect(status().isOk())
