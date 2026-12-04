@@ -28,7 +28,6 @@ public class LlmsTxtService {
                     "itinerarios paso a paso para frontend, backend, QA, datos e inteligencia artificial"),
             new Section("Noticias", "/noticias", "actualidad del sector tecnológico explicada para perfiles junior"),
             new Section("Glosario tech", "/glosario", "términos de programación explicados de forma sencilla"),
-            new Section("La C de commit", "/la-c-de-commit", "juego gratis para aprender programación de la A a la Z, con una pregunta por letra en tres niveles"),
             new Section("Testimonios", "/testimonios", "experiencias reales de personas de la comunidad"),
             new Section("Sobre el proyecto", "/sobre-el-proyecto", "qué es Primer Commit y por qué existe"),
             new Section("Contacto", "/contacto", "formulario para dudas, problemas con la cuenta, ayudar a la comunidad o colaborar"));

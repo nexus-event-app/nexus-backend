@@ -137,13 +137,16 @@ class GuideIntegrationTest {
     }
 
     @Test
-    void theApiGuideLinksToTheLetterGameInEachLanguage() throws Exception {
+    void theApiGuideSendsToTheGlossaryInsteadOfTheLetterGame() throws Exception {
         mvc.perform(get("/api/guides/que-es-una-api"))
-                .andExpect(jsonPath("$.content").value(containsString("prueba [La C de commit](/la-c-de-commit): con la A, API")));
+                .andExpect(jsonPath("$.content").value(containsString("tienes el [glosario](/glosario).")))
+                .andExpect(jsonPath("$.content").value(not(containsString("la-c-de-commit"))));
         mvc.perform(get("/api/guides/que-es-una-api").header("Accept-Language", "ca"))
-                .andExpect(jsonPath("$.content").value(containsString("prova [La C de commit](/la-c-de-commit): amb la A, API")));
+                .andExpect(jsonPath("$.content").value(containsString("tens el [glossari](/glosario).")))
+                .andExpect(jsonPath("$.content").value(not(containsString("la-c-de-commit"))));
         mvc.perform(get("/api/guides/que-es-una-api").header("Accept-Language", "en"))
-                .andExpect(jsonPath("$.content").value(containsString("try [C is for Commit](/la-c-de-commit): with A, API")));
+                .andExpect(jsonPath("$.content").value(containsString("check the [glossary](/glosario).")))
+                .andExpect(jsonPath("$.content").value(not(containsString("la-c-de-commit"))));
     }
 
     @Test
