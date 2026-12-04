@@ -58,8 +58,8 @@ notificaciones, moderación automática, panel de administración y SEO, en cast
   de mujeres, «Me apunto» (cuántos van, nunca quién), límite diario, sin duplicados y aviso por email a moderación.
 - **Empleo junior y prácticas** con prioridad para España (Adzuna) y filtros por nivel, modalidad y contrato;
   clasificador de nivel en varios idiomas, caducidad automática y ofertas guardadas.
-- **Foro**: discusiones, comentarios, «me gusta», mejor respuesta, edición, borrado y **reportes** con cola de
-  moderación.
+- **Foro** como un chat por temas: mensajes, respuestas citadas con aviso a quien recibe la respuesta, «me gusta»,
+  borrado y **reportes** con cola de moderación.
 - **Rutas de aprendizaje** con progreso por persona.
 - **Noticias** importadas de fuentes de confianza y **clasificadas por tema** automáticamente (IA, programación,
   ciberseguridad, carrera...), con detección de idioma, búsqueda y relacionadas.
@@ -191,7 +191,7 @@ El contrato completo (rutas, DTOs, errores y paginación) está en [`docs/API.md
 | Perfil | `/api/profile` (ver, editar, foto, borrar cuenta) · `/api/users/{id}` (perfil público) |
 | Noticias | `GET /api/news`, `/api/news/latest`, `/api/news/categories`, `/api/news/{id}` |
 | Empleo | `GET /api/jobs`, `/api/jobs/latest`, `/api/jobs/{id}` · `/api/saved-jobs` |
-| Foro | `/api/discussions` (CRUD, «me gusta», mejor respuesta) · `/api/comments` |
+| Foro | `/api/forum/channels/{tema}/messages`, `/api/forum/channels/activity`, `/api/forum/messages`, `/api/forum/messages/latest` · `/api/discussions` · `/api/comments` |
 | Eventos | `GET /api/events`, `/api/events/calendar`, `/api/events/cities` · `POST /api/events`, `/api/events/{id}/interest` |
 | Rutas | `/api/learning/progress` |
 | Comunidad | `/api/testimonials` · `/api/reports` · `/api/notifications` · `/api/search` |
