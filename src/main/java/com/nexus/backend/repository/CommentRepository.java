@@ -42,6 +42,11 @@ public interface CommentRepository extends JpaRepository<Comment, Long> {
                                       @Param("viewerId") Long viewerId,
                                       Pageable pageable);
 
+    @Query("select c from Comment c join fetch c.author join fetch c.discussion d join fetch d.author "
+            + "left join fetch c.replyTo r left join fetch r.author "
+            + "where d.isActive = true and c.held = false order by c.createdAt desc, c.id desc")
+    List<Comment> findLatestMessages(Pageable pageable);
+
     @Query("select d.category, max(c.createdAt) from Comment c join c.discussion d "
             + "where d.isActive = true and c.held = false group by d.category")
     List<Object[]> findLatestActivityByCategory();

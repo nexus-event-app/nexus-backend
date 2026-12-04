@@ -21,6 +21,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.time.LocalDateTime;
+import java.util.List;
 import java.util.Map;
 
 @RestController
@@ -29,6 +30,7 @@ import java.util.Map;
 public class ForumController {
 
     private static final String DEFAULT_PAGE_SIZE = "30";
+    private static final String LATEST_SIZE = "4";
 
     private final ForumChatService forumChatService;
 
@@ -44,6 +46,12 @@ public class ForumController {
     @GetMapping("/channels/activity")
     public ResponseEntity<Map<DiscussionCategory, LocalDateTime>> getLatestActivity() {
         return ResponseEntity.ok(forumChatService.getLatestActivity());
+    }
+
+    @GetMapping("/messages/latest")
+    public ResponseEntity<List<ForumMessageResponse>> getLatestMessages(
+            @RequestParam(defaultValue = LATEST_SIZE) int size) {
+        return ResponseEntity.ok(forumChatService.getLatestMessages(size));
     }
 
     @PostMapping("/messages")

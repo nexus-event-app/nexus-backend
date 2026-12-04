@@ -42,6 +42,7 @@ import java.util.Set;
 public class ForumChatServiceImpl implements ForumChatService {
 
     private static final int MAX_PAGE_SIZE = 50;
+    private static final int MAX_LATEST_SIZE = 10;
     private static final int TITLE_LENGTH = 80;
     private static final int EXCERPT_LENGTH = 90;
     private static final long NO_VIEWER = -1L;
@@ -108,6 +109,18 @@ public class ForumChatServiceImpl implements ForumChatService {
                     (current, candidate) -> candidate.isAfter(current) ? candidate : current);
         }
         return latest;
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<ForumMessageResponse> getLatestMessages(int size) {
+        int limit = Math.max(1, Math.min(size, MAX_LATEST_SIZE));
+        PageRequest firstRows = PageRequest.of(0, limit);
+        List<ForumMessageResponse> merged = new ArrayList<>();
+        discussionRepository.findLatestMessages(firstRows).forEach(discussion -> merged.add(toMessage(discussion, false)));
+        commentRepository.findLatestMessages(firstRows).forEach(comment -> merged.add(toMessage(comment, false)));
+        merged.sort(NEWEST_FIRST);
+        return List.copyOf(merged.subList(0, Math.min(limit, merged.size())));
     }
 
     private ForumMessageResponse postNewMessage(PostForumMessageRequest request, User author, List<String> heldWords) {

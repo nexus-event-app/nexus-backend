@@ -34,6 +34,9 @@ public interface DiscussionRepository extends JpaRepository<Discussion, Long>, J
                                          @Param("viewerId") Long viewerId,
                                          Pageable pageable);
 
+    @Query("select d from Discussion d join fetch d.author where d.isActive = true order by d.createdAt desc, d.id desc")
+    List<Discussion> findLatestMessages(Pageable pageable);
+
     @Query("select d.category, max(d.createdAt) from Discussion d where d.isActive = true group by d.category")
     List<Object[]> findLatestActivityByCategory();
 

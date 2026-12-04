@@ -119,7 +119,7 @@ public class SecurityConfig {
                                 "/api/jobs", "/api/jobs/latest", "/api/jobs/*",
                                 "/api/discussions", "/api/discussions/*",
                                 "/api/comments/discussion/*",
-                                "/api/forum/channels/activity", "/api/forum/channels/*/messages",
+                                "/api/forum/channels/activity", "/api/forum/channels/*/messages", "/api/forum/messages/latest",
                                 "/api/testimonials", "/api/testimonials/latest",
                                 "/api/events", "/api/events/calendar", "/api/events/cities",
                                 "/api/guides", "/api/guides/*",

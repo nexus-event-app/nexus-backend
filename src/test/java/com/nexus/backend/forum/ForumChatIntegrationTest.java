@@ -174,6 +174,21 @@ class ForumChatIntegrationTest {
                 .andExpect(jsonPath("$.EXPERIENCIAS").value(notNullValue()));
     }
 
+    @Test
+    void theHomePageReadsTheLatestMessagesOfEveryChannelWithoutAnAccount() throws Exception {
+        User author = users.create("Usuario de prueba", User.Role.USER, true);
+        JsonNode hello = send(author, message("PRESENTACIONES", "Hola, empiezo hoy con JavaScript"));
+        send(author, message("PROYECTOS", "Mi primera web con React"));
+        send(author, reply("PRESENTACIONES", "Bienvenida a la comunidad", "DISCUSSION", hello.get("id").asLong()));
+
+        JsonNode latest = read("/api/forum/messages/latest?size=2");
+        assertThat(latest).hasSize(2);
+        assertThat(latest.get(0).get("content").asText()).isEqualTo("Bienvenida a la comunidad");
+        assertThat(latest.get(0).get("replyTo").get("kind").asText()).isEqualTo("DISCUSSION");
+        assertThat(latest.get(1).get("content").asText()).isEqualTo("Mi primera web con React");
+        assertThat(latest.get(1).get("category").asText()).isEqualTo("PROYECTOS");
+    }
+
     private JsonNode send(User author, String body) throws Exception {
         String response = mvc.perform(post("/api/forum/messages").header("Authorization", users.bearer(author))
                         .contentType(MediaType.APPLICATION_JSON).content(body))
