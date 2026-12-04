@@ -1,7 +1,6 @@
 package com.nexus.backend.repository;
 
 import com.nexus.backend.entity.Notification;
-import com.nexus.backend.enums.NotificationType;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -29,10 +28,6 @@ public interface NotificationRepository extends JpaRepository<Notification, Long
     @Modifying
     @Query("update Notification n set n.readAt = :now where n.recipient.id = :recipientId and n.readAt is null")
     int markAllRead(@Param("recipientId") Long recipientId, @Param("now") LocalDateTime now);
-
-    @Modifying
-    @Query("delete from Notification n where n.type = :type and n.comment.id = :commentId")
-    void deleteByTypeAndCommentId(@Param("type") NotificationType type, @Param("commentId") Long commentId);
 
     @Modifying
     @Query("delete from Notification n where n.recipient.id = :userId or n.actor.id = :userId")

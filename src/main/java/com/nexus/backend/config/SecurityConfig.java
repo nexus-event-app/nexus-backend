@@ -119,13 +119,14 @@ public class SecurityConfig {
                                 "/api/jobs", "/api/jobs/latest", "/api/jobs/*",
                                 "/api/discussions", "/api/discussions/*",
                                 "/api/comments/discussion/*",
+                                "/api/forum/channels/activity", "/api/forum/channels/*/messages",
                                 "/api/testimonials", "/api/testimonials/latest",
                                 "/api/events", "/api/events/calendar", "/api/events/cities",
                                 "/api/guides", "/api/guides/*",
                                 "/api/search").permitAll()
                         .requestMatchers(HttpMethod.POST,
                                 "/api/discussions", "/api/discussions/*/like",
-                                "/api/comments", "/api/comments/*/like",
+                                "/api/comments", "/api/comments/*/like", "/api/forum/messages",
                                 "/api/testimonials").authenticated()
                         .requestMatchers(HttpMethod.PUT, "/api/discussions/*").authenticated()
                         .requestMatchers(HttpMethod.DELETE, "/api/discussions/*", "/api/comments/*").authenticated()

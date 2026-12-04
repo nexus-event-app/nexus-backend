@@ -16,8 +16,4 @@ public interface NotificationService {
     void markAllRead(UserDetail actor);
 
     void notifyNewComment(Comment comment);
-
-    void notifyAcceptedAnswer(Comment comment);
-
-    void withdrawAcceptedAnswer(Long commentId);
 }

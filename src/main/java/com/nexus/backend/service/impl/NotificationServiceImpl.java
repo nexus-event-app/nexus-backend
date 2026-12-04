@@ -59,20 +59,14 @@ public class NotificationServiceImpl implements NotificationService {
     @Transactional
     public void notifyNewComment(Comment comment) {
         Discussion discussion = comment.getDiscussion();
+        Comment replyTo = comment.getReplyTo();
+        if (replyTo != null) {
+            create(NotificationType.REPLY, replyTo.getAuthor(), comment.getAuthor(), discussion, comment);
+            if (replyTo.getAuthor().getId().equals(discussion.getAuthor().getId())) {
+                return;
+            }
+        }
         create(NotificationType.COMMENT, discussion.getAuthor(), comment.getAuthor(), discussion, comment);
-    }
-
-    @Override
-    @Transactional
-    public void notifyAcceptedAnswer(Comment comment) {
-        Discussion discussion = comment.getDiscussion();
-        create(NotificationType.ACCEPTED_ANSWER, comment.getAuthor(), discussion.getAuthor(), discussion, comment);
-    }
-
-    @Override
-    @Transactional
-    public void withdrawAcceptedAnswer(Long commentId) {
-        notificationRepository.deleteByTypeAndCommentId(NotificationType.ACCEPTED_ANSWER, commentId);
     }
 
     private void create(NotificationType type, User recipient, User actor, Discussion discussion, Comment comment) {

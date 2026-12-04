@@ -17,6 +17,7 @@ public class DiscussionResponse {
     private Long id;
     private String slug;
     private String title;
+    private boolean titled;
     private String content;
     private DiscussionCategory category;
     private String demoUrl;
@@ -29,7 +30,6 @@ public class DiscussionResponse {
     private boolean held;
     private Integer commentCount;
     private Integer likesCount;
-    private Long acceptedCommentId;
     private Boolean isLikedByCurrentUser;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;

@@ -59,14 +59,14 @@ public class Discussion extends TimestampedEntity {
     @Column(name = "held", nullable = false)
     private boolean held;
 
+    @Column(name = "titled", nullable = false)
+    private boolean titled = true;
+
     @Column(name = "demo_url", length = 500)
     private String demoUrl;
 
     @Column(name = "repo_url", length = 500)
     private String repoUrl;
-
-    @Column(name = "accepted_comment_id")
-    private Long acceptedCommentId;
 
     public boolean isVisible() {
         return Boolean.TRUE.equals(isActive);

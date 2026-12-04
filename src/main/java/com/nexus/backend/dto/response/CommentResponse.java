@@ -16,6 +16,9 @@ public class CommentResponse {
     private Long id;
     private String content;
     private Long discussionId;
+    private Long replyToCommentId;
+    private String replyToAuthorName;
+    private String replyToExcerpt;
     private Long authorId;
     private String authorName;
     private String authorAvatarUrl;

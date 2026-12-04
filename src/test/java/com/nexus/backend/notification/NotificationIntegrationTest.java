@@ -45,8 +45,6 @@ class NotificationIntegrationTest {
         mvc.perform(get("/api/notifications")).andExpect(status().isUnauthorized());
         mvc.perform(get("/api/notifications/unread-count")).andExpect(status().isUnauthorized());
         mvc.perform(put("/api/notifications/read-all")).andExpect(status().isUnauthorized());
-        mvc.perform(put("/api/discussions/1/accepted-answer").contentType(MediaType.APPLICATION_JSON)
-                .content("{\"commentId\":1}")).andExpect(status().isUnauthorized());
     }
 
     @Test
@@ -93,87 +91,6 @@ class NotificationIntegrationTest {
                 .andExpect(status().isNoContent());
         mvc.perform(get("/api/notifications/unread-count").header("Authorization", users.bearer(ana)))
                 .andExpect(jsonPath("$.count").value(0));
-    }
-
-    @Test
-    void onlyTheAuthorChoosesTheBestAnswerAndItsWriterIsNotified() throws Exception {
-        User ana = users.create("Ana", User.Role.USER, true);
-        User luis = users.create("Luis", User.Role.USER, true);
-        User admin = users.create("Admin", User.Role.USER, true);
-        admin.setRole(User.Role.ADMIN);
-        userRepository.save(admin);
-        Discussion discussion = discussion(ana, "Duda con JPA");
-        long answer = comment(luis, discussion, "Usa @Transactional en el servicio.");
-
-        String body = "{\"commentId\":" + answer + "}";
-        for (User other : new User[]{luis, admin}) {
-            mvc.perform(put("/api/discussions/" + discussion.getId() + "/accepted-answer")
-                            .header("Authorization", users.bearer(other))
-                            .contentType(MediaType.APPLICATION_JSON).content(body))
-                    .andExpect(status().isForbidden());
-        }
-
-        mvc.perform(put("/api/discussions/" + discussion.getId() + "/accepted-answer")
-                        .header("Authorization", users.bearer(ana))
-                        .contentType(MediaType.APPLICATION_JSON).content(body))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.acceptedCommentId").value(answer));
-        mvc.perform(get("/api/discussions/" + discussion.getId()))
-                .andExpect(jsonPath("$.acceptedCommentId").value(answer));
-        mvc.perform(get("/api/notifications").header("Authorization", users.bearer(luis)))
-                .andExpect(jsonPath("$.content", hasSize(1)))
-                .andExpect(jsonPath("$.content[0].type").value("ACCEPTED_ANSWER"))
-                .andExpect(jsonPath("$.content[0].commentId").value(answer));
-
-        mvc.perform(put("/api/discussions/" + discussion.getId() + "/accepted-answer")
-                .header("Authorization", users.bearer(ana))
-                .contentType(MediaType.APPLICATION_JSON).content(body)).andExpect(status().isOk());
-        mvc.perform(get("/api/notifications/unread-count").header("Authorization", users.bearer(luis)))
-                .andExpect(jsonPath("$.count").value(1));
-        mvc.perform(delete("/api/discussions/" + discussion.getId() + "/accepted-answer")
-                        .header("Authorization", users.bearer(ana)))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.acceptedCommentId").doesNotExist());
-        mvc.perform(get("/api/notifications/unread-count").header("Authorization", users.bearer(luis)))
-                .andExpect(jsonPath("$.count").value(0));
-    }
-
-    @Test
-    void rejectsCommentsFromAnotherDiscussion() throws Exception {
-        User ana = users.create("Ana", User.Role.USER, true);
-        Discussion mine = discussion(ana, "La mía");
-        Discussion other = discussion(users.create("Luis", User.Role.USER, true), "La de Luis");
-        long foreign = comment(ana, other, "Comentario en otra discusión");
-
-        mvc.perform(put("/api/discussions/" + mine.getId() + "/accepted-answer")
-                        .header("Authorization", users.bearer(ana))
-                        .contentType(MediaType.APPLICATION_JSON).content("{\"commentId\":" + foreign + "}"))
-                .andExpect(status().isBadRequest());
-        mvc.perform(put("/api/discussions/" + mine.getId() + "/accepted-answer")
-                        .header("Authorization", users.bearer(ana))
-                        .contentType(MediaType.APPLICATION_JSON).content("{}"))
-                .andExpect(status().isBadRequest());
-    }
-
-    @Test
-    void deletingTheBestAnswerReopensTheDiscussionAndRemovesItsNotifications() throws Exception {
-        User ana = users.create("Ana", User.Role.USER, true);
-        User luis = users.create("Luis", User.Role.USER, true);
-        Discussion discussion = discussion(ana, "Se resolverá y se borrará");
-        long answer = comment(luis, discussion, "Esta es la buena.");
-        mvc.perform(put("/api/discussions/" + discussion.getId() + "/accepted-answer")
-                .header("Authorization", users.bearer(ana))
-                .contentType(MediaType.APPLICATION_JSON).content("{\"commentId\":" + answer + "}"));
-
-        mvc.perform(delete("/api/comments/" + answer).header("Authorization", users.bearer(luis)))
-                .andExpect(status().isNoContent());
-
-        mvc.perform(get("/api/discussions/" + discussion.getId()))
-                .andExpect(jsonPath("$.acceptedCommentId").doesNotExist());
-        mvc.perform(get("/api/notifications").header("Authorization", users.bearer(luis)))
-                .andExpect(jsonPath("$.content", hasSize(0)));
-        mvc.perform(get("/api/notifications").header("Authorization", users.bearer(ana)))
-                .andExpect(jsonPath("$.content", hasSize(0)));
     }
 
     @Test

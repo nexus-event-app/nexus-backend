@@ -24,10 +24,6 @@ public interface DiscussionService {
 
     void deleteDiscussion(Long id, UserDetail actor);
 
-    DiscussionResponse acceptAnswer(Long id, Long commentId, UserDetail actor);
-
-    DiscussionResponse clearAcceptedAnswer(Long id, UserDetail actor);
-
     DiscussionResponse toggleLike(Long id, UserDetail actor);
 
     PageResponse<DiscussionResponse> getDiscussionsByAuthor(Long authorId, int page, int size, UserDetail viewer);

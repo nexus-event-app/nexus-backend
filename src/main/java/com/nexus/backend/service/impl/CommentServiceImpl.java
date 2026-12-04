@@ -100,10 +100,6 @@ public class CommentServiceImpl implements CommentService {
             throw new ForbiddenOperationException("error.comment.deleteForbidden");
         }
 
-        Discussion discussion = comment.getDiscussion();
-        if (id.equals(discussion.getAcceptedCommentId())) {
-            discussion.setAcceptedCommentId(null);
-        }
         reportRepository.closePending(ReportTargetType.COMMENT, id, ReportStatus.RESOLVED, ReportAction.DELETE,
                 userRepository.getReferenceById(actor.getId()), LocalDateTime.now());
         commentLikeRepository.deleteAllByCommentId(id);

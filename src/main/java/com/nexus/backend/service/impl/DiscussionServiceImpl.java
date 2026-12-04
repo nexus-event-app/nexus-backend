@@ -175,48 +175,6 @@ public class DiscussionServiceImpl implements DiscussionService {
 
     @Override
     @Transactional
-    public DiscussionResponse acceptAnswer(Long id, Long commentId, UserDetail actor) {
-        Discussion discussion = findActive(id);
-        assertIsAuthor(discussion, actor);
-        Comment comment = commentRepository.findById(commentId)
-                .filter(found -> found.getDiscussion().getId().equals(id) && !found.isHeld())
-                .orElseThrow(() -> new BadRequestException("error.comment.notInDiscussion"));
-
-        if (!commentId.equals(discussion.getAcceptedCommentId())) {
-            if (discussion.getAcceptedCommentId() != null) {
-                notificationService.withdrawAcceptedAnswer(discussion.getAcceptedCommentId());
-            }
-            discussion.setAcceptedCommentId(commentId);
-            notificationService.notifyAcceptedAnswer(comment);
-            log.info("Discusión id={}: comentario id={} marcado como mejor respuesta", id, commentId);
-        }
-        return toResponse(discussion, isLiked(id, actor));
-    }
-
-    @Override
-    @Transactional
-    public DiscussionResponse clearAcceptedAnswer(Long id, UserDetail actor) {
-        Discussion discussion = findActive(id);
-        assertIsAuthor(discussion, actor);
-        if (discussion.getAcceptedCommentId() != null) {
-            notificationService.withdrawAcceptedAnswer(discussion.getAcceptedCommentId());
-            discussion.setAcceptedCommentId(null);
-        }
-        return toResponse(discussion, isLiked(id, actor));
-    }
-
-    private void assertIsAuthor(Discussion discussion, UserDetail actor) {
-        if (!discussion.getAuthor().getId().equals(actor.getId())) {
-            throw new ForbiddenOperationException("error.discussion.acceptForbidden");
-        }
-    }
-
-    private boolean isLiked(Long id, UserDetail actor) {
-        return discussionLikeRepository.findByDiscussionIdAndUserId(id, actor.getId()).isPresent();
-    }
-
-    @Override
-    @Transactional
     public DiscussionResponse toggleLike(Long id, UserDetail actor) {
         Discussion discussion = findActive(id);
         Optional<DiscussionLike> existing = discussionLikeRepository.findByDiscussionIdAndUserId(id, actor.getId());

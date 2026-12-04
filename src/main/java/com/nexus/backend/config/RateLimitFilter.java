@@ -45,6 +45,7 @@ public class RateLimitFilter extends OncePerRequestFilter {
             new Rule("google-complete", "/api/auth/google/complete", 5, Duration.ofHours(1)),
             new Rule("discussion", "/api/discussions", 10, Duration.ofHours(1)),
             new Rule("comment", "/api/comments", 30, Duration.ofHours(1)),
+            new Rule("forum-message", "/api/forum/messages", 60, Duration.ofHours(1)),
             new Rule("testimonial", "/api/testimonials", 5, Duration.ofHours(1)),
             new Rule("report", "/api/reports", 20, Duration.ofHours(1)),
             new Rule("avatar", "/api/profile/avatar", 20, Duration.ofHours(1)),
