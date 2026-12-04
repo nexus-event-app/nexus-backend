@@ -19,6 +19,8 @@ public class DiscussionResponse {
     private String title;
     private String content;
     private DiscussionCategory category;
+    private String demoUrl;
+    private String repoUrl;
     private Long authorId;
     private String authorName;
     private String authorAvatarUrl;

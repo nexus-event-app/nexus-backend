@@ -5,5 +5,12 @@ public enum DiscussionCategory {
     RECURSOS,
     EXPERIENCIAS,
     NETWORKING,
-    GENERAL
+    GENERAL,
+    PRESENTACIONES,
+    PROYECTOS,
+    PORTFOLIO;
+
+    public boolean isShowcase() {
+        return this == PROYECTOS || this == PORTFOLIO;
+    }
 }
