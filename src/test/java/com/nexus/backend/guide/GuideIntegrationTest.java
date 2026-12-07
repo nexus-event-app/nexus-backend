@@ -50,6 +50,17 @@ class GuideIntegrationTest {
     }
 
     @Test
+    void theCybersecurityGuideSendsToTheCybersecurityThemeOfTheGame() throws Exception {
+        mvc.perform(get("/api/guides/ciberseguridad-basica-para-principiantes"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.category").value("PRIMEROS_PASOS"))
+                .andExpect(jsonPath("$.content").value(containsString("(/alfabyte?tema=cyber)")));
+        mvc.perform(get("/api/guides/ciberseguridad-basica-para-principiantes").header("Accept-Language", "en"))
+                .andExpect(jsonPath("$.title").value("Cybersecurity basics for beginners: protect your accounts and your code from day one"))
+                .andExpect(jsonPath("$.content").value(containsString("(/alfabyte?tema=cyber)")));
+    }
+
+    @Test
     void eachPersonReadsTheGuidesInTheirLanguage() throws Exception {
         mvc.perform(get("/api/guides/que-hacer-despues-de-un-bootcamp").header("Accept-Language", "ca"))
                 .andExpect(status().isOk())
@@ -109,7 +120,8 @@ class GuideIntegrationTest {
     void everyGuideEndsWithFrequentlyAskedQuestionsInEachLanguage() throws Exception {
         for (String slug : new String[]{"que-hacer-despues-de-un-bootcamp", "como-preparar-tu-primera-entrevista-tecnica",
                 "git-y-github-para-principiantes", "tu-primer-meetup-tech", "sindrome-del-impostor", "docker-para-principiantes", "programar-con-ia",
-                "advent-of-code-para-principiantes", "typescript-para-principiantes", "que-es-una-api"}) {
+                "advent-of-code-para-principiantes", "typescript-para-principiantes", "que-es-una-api",
+                "ciberseguridad-basica-para-principiantes"}) {
             mvc.perform(get("/api/guides/" + slug))
                     .andExpect(jsonPath("$.content").value(containsString("## Preguntas frecuentes\n\n### ¿")));
             mvc.perform(get("/api/guides/" + slug).header("Accept-Language", "ca"))
