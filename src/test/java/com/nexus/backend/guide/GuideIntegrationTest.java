@@ -1,6 +1,7 @@
 package com.nexus.backend.guide;
 
 import com.nexus.backend.entity.User;
+import com.nexus.backend.repository.UserRepository;
 import com.nexus.backend.support.TestUsers;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -9,6 +10,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.web.servlet.MockMvc;
+
+import java.time.LocalDateTime;
 
 import static org.hamcrest.Matchers.contains;
 import static org.hamcrest.Matchers.containsString;
@@ -30,6 +33,8 @@ class GuideIntegrationTest {
     private MockMvc mvc;
     @Autowired
     private TestUsers users;
+    @Autowired
+    private UserRepository userRepository;
 
     @Test
     void theFirstGuideIsPublishedAndAnyoneCanReadIt() throws Exception {
@@ -114,6 +119,45 @@ class GuideIntegrationTest {
         mvc.perform(get("/api/guides/guia-con-etiquetas").header("Accept-Language", "ca"))
                 .andExpect(jsonPath("$.language").value("es"))
                 .andExpect(jsonPath("$.keywords", contains("Uno", "Dos", "Tres")));
+    }
+
+    @Test
+    void aGuideWrittenByAUserShowsWhoCreatedItAndLinksToTheirProfile() throws Exception {
+        String admin = users.bearer(users.create("Admin guías", User.Role.ADMIN, true));
+        User lucia = users.create("Lucía Píldoras", User.Role.USER, true);
+        mvc.perform(post("/api/admin/guides").header("Authorization", admin)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {"title":"Píldora de la comunidad","description":"Escrita por una usuaria.",
+                                 "content":"## Hola\\n\\nTexto.","category":"COMUNIDAD","published":true,"authorId":%d}
+                                """.formatted(lucia.getId())))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.author.id").value(lucia.getId()))
+                .andExpect(jsonPath("$.author.name").value("Lucía Píldoras"));
+        mvc.perform(get("/api/guides/pildora-de-la-comunidad"))
+                .andExpect(jsonPath("$.author.id").value(lucia.getId()))
+                .andExpect(jsonPath("$.author.name").value("Lucía Píldoras"))
+                .andExpect(jsonPath("$.author.email").doesNotExist());
+        mvc.perform(get("/api/guides"))
+                .andExpect(jsonPath("$[?(@.slug == 'pildora-de-la-comunidad')].author").isEmpty());
+
+        lucia.setDeletedAt(LocalDateTime.now());
+        userRepository.save(lucia);
+        mvc.perform(get("/api/guides/pildora-de-la-comunidad"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.author").doesNotExist());
+    }
+
+    @Test
+    void aGuideCannotBeCreditedToAUserThatDoesNotExist() throws Exception {
+        String admin = users.bearer(users.create("Admin guías", User.Role.ADMIN, true));
+        mvc.perform(post("/api/admin/guides").header("Authorization", admin)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {"title":"Autoría inventada","description":"No existe.","content":"Texto.",
+                                 "category":"COMUNIDAD","published":false,"authorId":999999}
+                                """))
+                .andExpect(status().isBadRequest());
     }
 
     @Test

@@ -13,19 +13,21 @@ public record AdminGuideResponse(Long id, String slug, String title, String desc
                                  String titleEn, String descriptionEn, String contentEn,
                                  String keywords, String keywordsCa, String keywordsEn,
                                  List<String> languages, GuideCategory category, boolean published,
-                                 LocalDateTime publishedAt, LocalDateTime updatedAt) {
+                                 LocalDateTime publishedAt, LocalDateTime updatedAt,
+                                 GuideResponse.Author author) {
 
     public static AdminGuideResponse full(Guide guide) {
         return new AdminGuideResponse(guide.getId(), guide.getSlug(), guide.getTitle(), guide.getDescription(),
                 guide.getContent(), guide.getTitleCa(), guide.getDescriptionCa(), guide.getContentCa(),
                 guide.getTitleEn(), guide.getDescriptionEn(), guide.getContentEn(), guide.getKeywords(),
                 guide.getKeywordsCa(), guide.getKeywordsEn(), GuideResponse.languages(guide),
-                guide.getCategory(), guide.isPublished(), guide.getPublishedAt(), guide.getUpdatedAt());
+                guide.getCategory(), guide.isPublished(), guide.getPublishedAt(), guide.getUpdatedAt(),
+                GuideResponse.Author.of(guide.getAuthor()));
     }
 
     public static AdminGuideResponse summary(Guide guide) {
         return new AdminGuideResponse(guide.getId(), guide.getSlug(), guide.getTitle(), guide.getDescription(), null,
                 null, null, null, null, null, null, null, null, null, GuideResponse.languages(guide), guide.getCategory(),
-                guide.isPublished(), guide.getPublishedAt(), guide.getUpdatedAt());
+                guide.isPublished(), guide.getPublishedAt(), guide.getUpdatedAt(), null);
     }
 }

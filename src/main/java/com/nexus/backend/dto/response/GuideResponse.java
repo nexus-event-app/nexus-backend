@@ -2,6 +2,7 @@ package com.nexus.backend.dto.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.nexus.backend.entity.Guide;
+import com.nexus.backend.entity.User;
 import com.nexus.backend.enums.GuideCategory;
 
 import java.time.LocalDateTime;
@@ -13,7 +14,15 @@ import java.util.Locale;
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public record GuideResponse(Long id, String slug, String title, String description, String content, String language,
                             List<String> languages, List<String> keywords, GuideCategory category, boolean published,
-                            LocalDateTime publishedAt, LocalDateTime updatedAt) {
+                            LocalDateTime publishedAt, LocalDateTime updatedAt, Author author) {
+
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    public record Author(Long id, String name, String avatarUrl) {
+
+        public static Author of(User user) {
+            return user == null || user.isDeleted() ? null : new Author(user.getId(), user.getName(), user.getAvatarUrl());
+        }
+    }
 
     public static GuideResponse full(Guide guide, Locale locale) {
         return of(guide, locale, true);
@@ -47,7 +56,7 @@ public record GuideResponse(Long id, String slug, String title, String descripti
         });
         return new GuideResponse(guide.getId(), guide.getSlug(), title, description, content, language,
                 languages(guide), keywords, guide.getCategory(), guide.isPublished(), guide.getPublishedAt(),
-                guide.getUpdatedAt());
+                guide.getUpdatedAt(), withContent ? Author.of(guide.getAuthor()) : null);
     }
 
     private static List<String> keywordList(String keywords) {

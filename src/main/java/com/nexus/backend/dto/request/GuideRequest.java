@@ -5,6 +5,7 @@ import com.nexus.backend.util.TextUtil;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
+import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -60,6 +61,9 @@ public class GuideRequest {
     private GuideCategory category = GuideCategory.PRIMEROS_PASOS;
 
     private boolean published;
+
+    @Positive(message = "{validation.guide.author.invalid}")
+    private Long authorId;
 
     public void setTitle(String title) {
         this.title = TextUtil.cleanLine(title);

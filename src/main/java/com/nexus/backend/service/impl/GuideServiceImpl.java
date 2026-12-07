@@ -4,9 +4,12 @@ import com.nexus.backend.dto.request.GuideRequest;
 import com.nexus.backend.dto.response.AdminGuideResponse;
 import com.nexus.backend.dto.response.GuideResponse;
 import com.nexus.backend.entity.Guide;
+import com.nexus.backend.entity.User;
+import com.nexus.backend.exception.BadRequestException;
 import com.nexus.backend.exception.ConflictException;
 import com.nexus.backend.exception.ResourceNotFoundException;
 import com.nexus.backend.repository.GuideRepository;
+import com.nexus.backend.repository.UserRepository;
 import com.nexus.backend.service.GuideService;
 import com.nexus.backend.util.SlugUtil;
 import lombok.RequiredArgsConstructor;
@@ -23,8 +26,10 @@ public class GuideServiceImpl implements GuideService {
 
     private static final String NOT_FOUND_MESSAGE = "error.guide.notFound";
     private static final String SLUG_TAKEN_MESSAGE = "error.guide.slugTaken";
+    private static final String AUTHOR_NOT_FOUND_MESSAGE = "error.guide.authorNotFound";
 
     private final GuideRepository guideRepository;
+    private final UserRepository userRepository;
 
     @Override
     @Transactional(readOnly = true)
@@ -89,7 +94,7 @@ public class GuideServiceImpl implements GuideService {
                 : request.getSlug();
     }
 
-    private static void apply(Guide guide, GuideRequest request, String slug) {
+    private void apply(Guide guide, GuideRequest request, String slug) {
         guide.setTitle(request.getTitle());
         guide.setSlug(slug);
         guide.setDescription(request.getDescription());
@@ -104,10 +109,20 @@ public class GuideServiceImpl implements GuideService {
         guide.setKeywordsCa(request.getKeywordsCa());
         guide.setKeywordsEn(request.getKeywordsEn());
         guide.setCategory(request.getCategory());
+        guide.setAuthor(authorFor(request.getAuthorId()));
         guide.setPublished(request.isPublished());
         if (request.isPublished() && guide.getPublishedAt() == null) {
             guide.setPublishedAt(LocalDateTime.now());
         }
+    }
+
+    private User authorFor(Long authorId) {
+        if (authorId == null) {
+            return null;
+        }
+        return userRepository.findById(authorId)
+                .filter(user -> !user.isDeleted())
+                .orElseThrow(() -> new BadRequestException(AUTHOR_NOT_FOUND_MESSAGE));
     }
 
     private Guide findById(Long id) {
