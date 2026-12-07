@@ -60,9 +60,11 @@ class GameIntegrationTest {
                 .andExpect(jsonPath("$.letters", hasSize(27)))
                 .andExpect(jsonPath("$.letters[0].letter").value("A"))
                 .andExpect(jsonPath("$.letters[0].verdict").value("correct"))
-                .andExpect(jsonPath("$.letters[0].solution").value("API"))
+                .andExpect(jsonPath("$.letters[0].solution").doesNotExist())
                 .andExpect(jsonPath("$.letters[1].verdict").value("wrong"))
+                .andExpect(jsonPath("$.letters[1].solution").value("bug"))
                 .andExpect(jsonPath("$.letters[2].verdict").value("blank"))
+                .andExpect(jsonPath("$.letters[2].solution").isNotEmpty())
                 .andExpect(jsonPath("$.letters[3].verdict").value("wrong"));
     }
 
@@ -115,6 +117,8 @@ class GameIntegrationTest {
     @Test
     void rechazaNivelesIdiomasYRespuestasNoValidos() throws Exception {
         mvc.perform(grade("inventado", "es", Map.of())).andExpect(status().isBadRequest());
+        mvc.perform(grade("frontend-pro", "es", correctAnswers("frontend-pro", "es", 0)))
+                .andExpect(status().isBadRequest());
         mvc.perform(grade("basics", "fr", Map.of())).andExpect(status().isBadRequest());
         mvc.perform(grade("basics", "es", Map.of("A", "x".repeat(101)))).andExpect(status().isBadRequest());
         mvc.perform(grade("basics", "es", Map.of("AB", "api"))).andExpect(status().isBadRequest());

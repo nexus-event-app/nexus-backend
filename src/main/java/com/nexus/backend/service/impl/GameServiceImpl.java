@@ -6,6 +6,7 @@ import com.nexus.backend.entity.GameAchievement;
 import com.nexus.backend.entity.GameAchievementId;
 import com.nexus.backend.exception.BadRequestException;
 import com.nexus.backend.game.GameAnswerKey;
+import com.nexus.backend.game.GamePublication;
 import com.nexus.backend.repository.GameAchievementRepository;
 import com.nexus.backend.repository.UserRepository;
 import com.nexus.backend.security.UserDetail;
@@ -26,6 +27,7 @@ public class GameServiceImpl implements GameService {
     private static final String BLANK = "blank";
 
     private final GameAnswerKey answerKey;
+    private final GamePublication publication;
     private final GameAchievementRepository achievementRepository;
     private final UserRepository userRepository;
 
@@ -33,11 +35,11 @@ public class GameServiceImpl implements GameService {
     @Transactional
     public GameResultResponse grade(GameResultRequest request, UserDetail actor) {
         Map<String, GameAnswerKey.Answer> key = answerKey.answersFor(request.getLevelId(), request.getLanguage())
+                .filter(answers -> publication.isPublished(request.getLevelId()))
                 .orElseThrow(() -> new BadRequestException("error.game.unknownLevel"));
         Map<String, String> given = request.getAnswers();
         List<GameResultResponse.Letter> letters = key.entrySet().stream()
-                .map(entry -> new GameResultResponse.Letter(entry.getKey(),
-                        verdict(entry.getValue(), given.get(entry.getKey())), entry.getValue().solution()))
+                .map(entry -> letter(entry.getKey(), entry.getValue(), given.get(entry.getKey())))
                 .toList();
         int correct = (int) letters.stream().filter(letter -> CORRECT.equals(letter.verdict())).count();
         int needed = GameAnswerKey.neededToPass(letters.size());
@@ -54,6 +56,11 @@ public class GameServiceImpl implements GameService {
             achievementRepository.save(new GameAchievement(id));
         }
         return true;
+    }
+
+    private static GameResultResponse.Letter letter(String letter, GameAnswerKey.Answer answer, String text) {
+        String verdict = verdict(answer, text);
+        return new GameResultResponse.Letter(letter, verdict, CORRECT.equals(verdict) ? null : answer.solution());
     }
 
     private static String verdict(GameAnswerKey.Answer answer, String text) {
