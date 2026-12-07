@@ -4,6 +4,7 @@ import com.nexus.backend.dto.request.DeleteAccountRequest;
 import com.nexus.backend.entity.User;
 import com.nexus.backend.exception.BadRequestException;
 import com.nexus.backend.exception.ForbiddenOperationException;
+import com.nexus.backend.repository.GameAchievementRepository;
 import com.nexus.backend.repository.LearningProgressRepository;
 import com.nexus.backend.repository.NotificationRepository;
 import com.nexus.backend.repository.SavedJobRepository;
@@ -36,6 +37,7 @@ public class AccountDeletionServiceImpl implements AccountDeletionService {
     private final TestimonialService testimonialService;
     private final SavedJobRepository savedJobRepository;
     private final LearningProgressRepository learningProgressRepository;
+    private final GameAchievementRepository gameAchievementRepository;
     private final NotificationRepository notificationRepository;
     private final UserTokenRepository userTokenRepository;
     private final AvatarStorage avatarStorage;
@@ -57,6 +59,7 @@ public class AccountDeletionServiceImpl implements AccountDeletionService {
         testimonialRepository.findIdsByUserId(id).forEach(testimonialService::deleteTestimonial);
         savedJobRepository.deleteAllByUserId(id);
         learningProgressRepository.deleteAllByUserId(id);
+        gameAchievementRepository.deleteAllByUserId(id);
         notificationRepository.deleteAllInvolving(id);
         userTokenRepository.deleteAllByUserId(id);
 

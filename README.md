@@ -194,6 +194,7 @@ El contrato completo (rutas, DTOs, errores y paginación) está en [`docs/API.md
 | Foro | `/api/forum/channels/{tema}/messages`, `/api/forum/channels/activity`, `/api/forum/messages`, `/api/forum/messages/latest` · `/api/discussions` · `/api/comments` |
 | Eventos | `GET /api/events`, `/api/events/calendar`, `/api/events/cities` · `POST /api/events`, `/api/events/{id}/interest` |
 | Rutas | `/api/learning/progress` |
+| Juego | `POST /api/game/results` (corrige la partida y guarda los logros Junior y Pro) |
 | Comunidad | `/api/testimonials` · `/api/reports` · `/api/notifications` · `/api/search` |
 | Administración | `/api/admin/stats`, `news`, `jobs`, `discussions`, `testimonials`, `events`, `reports`, `users`, `uploads/image`, `import-sources` |
 | SEO | `/sitemap.xml`, `/robots.txt` |

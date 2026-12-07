@@ -17,5 +17,7 @@ public record ProfileResponse(
         String avatarUrl,
         LocalDateTime memberSince,
         @JsonInclude(JsonInclude.Include.NON_NULL) Long discussionCount,
-        @JsonInclude(JsonInclude.Include.NON_NULL) Long testimonialCount) {
+        @JsonInclude(JsonInclude.Include.NON_NULL) Long testimonialCount,
+        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> achievements,
+        @JsonInclude(JsonInclude.Include.NON_NULL) Boolean showAchievements) {
 }

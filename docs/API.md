@@ -105,6 +105,7 @@ Los mensajes de error, de validación y los emails salen en el idioma de `Accept
 | POST | `/api/auth/forgot-password` | `{ email }` → 202 siempre, exista o no la cuenta; si existe y está activa, envía un enlace válido 1 hora |
 | POST | `/api/auth/reset-password` | `{ token, password }` → 204; 400 si el enlace no es válido, ya se usó o caducó. Invalida los JWT anteriores |
 | POST | `/api/auth/verify-email` | `{ token }` → 204; 400 si el enlace no es válido, ya se usó o caducó (48 horas) |
+| POST | `/api/game/results` | Corrige una partida de La C de commit: `{ levelId, language, answers: { "A": "texto" } }` → `{ correct, total, needed, passed, achievementSaved, letters: [{ letter, verdict, solution }] }` (`verdict`: `correct`, `wrong` o `blank`). Las respuestas solo están en el servidor (`game/respuestas.json`). Con sesión, al superar un nivel Junior o Pro se guarda el logro (`achievementSaved`). Máximo 60 por hora; 400 si el nivel, el idioma o las respuestas no son válidos |
 
 En los GET de discusiones y comentarios, si llega un token válido se rellena `isLikedByCurrentUser`; si no hay token o es inválido se trata como anónimo (nunca error).
 
@@ -112,7 +113,7 @@ En los GET de discusiones y comentarios, si llega un token válido se rellena `i
 | Método | Ruta | Notas |
 |---|---|---|
 | GET | `/api/auth/me` | `UserResponse` |
-| DELETE | `/api/profile` | 204; elimina la propia cuenta. Cuerpo `{ password }` si la cuenta tiene contraseña (400 si falta o no es correcta); 403 para ADMIN. Borra testimonios, ofertas guardadas, progreso, notificaciones y foto; las discusiones y respuestas se quedan firmadas como «Cuenta eliminada» y el email queda libre |
+| DELETE | `/api/profile` | 204; elimina la propia cuenta. Cuerpo `{ password }` si la cuenta tiene contraseña (400 si falta o no es correcta); 403 para ADMIN. Borra testimonios, ofertas guardadas, progreso, logros del juego, notificaciones y foto; las discusiones y respuestas se quedan firmadas como «Cuenta eliminada» y el email queda libre |
 | POST | `/api/auth/resend-verification` | 202; envía un nuevo enlace de verificación e invalida el anterior. 400 si el email ya está verificado |
 | GET | `/api/discussions/mine?page&size` | `PageResponse<DiscussionResponse>` |
 | POST | `/api/discussions` | 201 `DiscussionResponse` |

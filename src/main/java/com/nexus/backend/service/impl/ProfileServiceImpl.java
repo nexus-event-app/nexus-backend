@@ -10,6 +10,7 @@ import com.nexus.backend.exception.ResourceNotFoundException;
 import com.nexus.backend.mapper.TestimonialMapper;
 import com.nexus.backend.moderation.ContentModeration;
 import com.nexus.backend.repository.DiscussionRepository;
+import com.nexus.backend.repository.GameAchievementRepository;
 import com.nexus.backend.repository.TestimonialRepository;
 import com.nexus.backend.repository.UserRepository;
 import com.nexus.backend.repository.spec.DiscussionSpecifications;
@@ -38,6 +39,7 @@ public class ProfileServiceImpl implements ProfileService {
     private final UserRepository userRepository;
     private final DiscussionRepository discussionRepository;
     private final TestimonialRepository testimonialRepository;
+    private final GameAchievementRepository achievementRepository;
     private final DiscussionService discussionService;
     private final AccountService accountService;
     private final AvatarStorage avatarStorage;
@@ -122,6 +124,9 @@ public class ProfileServiceImpl implements ProfileService {
         user.setTechnologies(request.getTechnologies().isEmpty() ? null : String.join(SEPARATOR, request.getTechnologies()));
         user.setGithubUrl(request.getGithubUrl());
         user.setLinkedinUrl(request.getLinkedinUrl());
+        if (request.getShowAchievements() != null) {
+            user.setShowAchievements(request.getShowAchievements());
+        }
         return toResponse(userRepository.save(user), withActivity);
     }
 
@@ -162,7 +167,9 @@ public class ProfileServiceImpl implements ProfileService {
                 user.getCreatedAt(),
                 withActivity ? discussionRepository.count(DiscussionSpecifications.isActive()
                         .and(DiscussionSpecifications.hasAuthor(user.getId()))) : null,
-                withActivity ? testimonialRepository.countPublishedByUserId(user.getId()) : null);
+                withActivity ? testimonialRepository.countPublishedByUserId(user.getId()) : null,
+                withActivity || user.isShowAchievements() ? achievementRepository.findLevelIdsByUserId(user.getId()) : null,
+                withActivity ? user.isShowAchievements() : null);
     }
 
     private static void afterTransaction(Runnable onCommit, Runnable onRollback) {

@@ -42,6 +42,8 @@ public class UpdateProfileRequest {
     @Pattern(regexp = LINKEDIN_PATTERN, message = "{validation.linkedin.pattern}")
     private String linkedinUrl;
 
+    private Boolean showAchievements;
+
     public void setName(String name) {
         this.name = TextUtil.cleanLine(name);
     }
@@ -66,6 +68,10 @@ public class UpdateProfileRequest {
                 .filter(value -> value != null && !value.isEmpty())
                 .forEach(value -> unique.putIfAbsent(value.toLowerCase(Locale.ROOT), value));
         this.technologies = new ArrayList<>(unique.values());
+    }
+
+    public void setShowAchievements(Boolean showAchievements) {
+        this.showAchievements = showAchievements;
     }
 
     public void setGithubUrl(String githubUrl) {

@@ -1,0 +1,5913 @@
+{
+  "basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "bug"
+        ],
+        "solution": "bug"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "entorno"
+        ],
+        "solution": "entorno"
+      },
+      "F": {
+        "answers": [
+          "frontend",
+          "front"
+        ],
+        "solution": "frontend"
+      },
+      "G": {
+        "answers": [
+          "git"
+        ],
+        "solution": "Git"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "ide"
+        ],
+        "solution": "IDE"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kanban"
+        ],
+        "solution": "Kanban"
+      },
+      "L": {
+        "answers": [
+          "linux"
+        ],
+        "solution": "Linux"
+      },
+      "M": {
+        "answers": [
+          "merge"
+        ],
+        "solution": "merge"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "Ñ": {
+        "answers": [
+          "contrasena"
+        ],
+        "solution": "contraseña"
+      },
+      "O": {
+        "answers": [
+          "objetos"
+        ],
+        "solution": "objetos"
+      },
+      "P": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Q": {
+        "answers": [
+          "qa"
+        ],
+        "solution": "QA"
+      },
+      "R": {
+        "answers": [
+          "react",
+          "reactjs"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "terminal"
+        ],
+        "solution": "terminal"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "wordpress"
+        ],
+        "solution": "WordPress"
+      },
+      "X": {
+        "answers": [
+          "excepcion"
+        ],
+        "solution": "excepción"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "zip"
+        ],
+        "solution": "ZIP"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "bug"
+        ],
+        "solution": "bug"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "entorn"
+        ],
+        "solution": "entorn"
+      },
+      "F": {
+        "answers": [
+          "frontend",
+          "front"
+        ],
+        "solution": "frontend"
+      },
+      "G": {
+        "answers": [
+          "git"
+        ],
+        "solution": "Git"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "ide"
+        ],
+        "solution": "IDE"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kanban"
+        ],
+        "solution": "Kanban"
+      },
+      "L": {
+        "answers": [
+          "linux"
+        ],
+        "solution": "Linux"
+      },
+      "M": {
+        "answers": [
+          "merge"
+        ],
+        "solution": "merge"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "O": {
+        "answers": [
+          "objectes"
+        ],
+        "solution": "objectes"
+      },
+      "P": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Q": {
+        "answers": [
+          "qa"
+        ],
+        "solution": "QA"
+      },
+      "R": {
+        "answers": [
+          "react",
+          "reactjs"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "terminal"
+        ],
+        "solution": "terminal"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "wordpress"
+        ],
+        "solution": "WordPress"
+      },
+      "X": {
+        "answers": [
+          "excepcio"
+        ],
+        "solution": "excepció"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "zip"
+        ],
+        "solution": "ZIP"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "bug"
+        ],
+        "solution": "bug"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "environment",
+          "env"
+        ],
+        "solution": "environment"
+      },
+      "F": {
+        "answers": [
+          "frontend",
+          "front"
+        ],
+        "solution": "frontend"
+      },
+      "G": {
+        "answers": [
+          "git"
+        ],
+        "solution": "Git"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "ide"
+        ],
+        "solution": "IDE"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kanban"
+        ],
+        "solution": "Kanban"
+      },
+      "L": {
+        "answers": [
+          "linux"
+        ],
+        "solution": "Linux"
+      },
+      "M": {
+        "answers": [
+          "merge"
+        ],
+        "solution": "merge"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "O": {
+        "answers": [
+          "object",
+          "objects"
+        ],
+        "solution": "object"
+      },
+      "P": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Q": {
+        "answers": [
+          "qa"
+        ],
+        "solution": "QA"
+      },
+      "R": {
+        "answers": [
+          "react",
+          "reactjs"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "terminal"
+        ],
+        "solution": "terminal"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "wordpress"
+        ],
+        "solution": "WordPress"
+      },
+      "X": {
+        "answers": [
+          "exception"
+        ],
+        "solution": "exception"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "zip"
+        ],
+        "solution": "ZIP"
+      }
+    }
+  },
+  "junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "B": {
+        "answers": [
+          "backend",
+          "back"
+        ],
+        "solution": "backend"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http",
+          "https"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "indice",
+          "index"
+        ],
+        "solution": "índice"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "linter"
+        ],
+        "solution": "linter"
+      },
+      "M": {
+        "answers": [
+          "mvc"
+        ],
+        "solution": "MVC"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "Ñ": {
+        "answers": [
+          "diseno"
+        ],
+        "solution": "diseño"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "pullrequest",
+          "pr"
+        ],
+        "solution": "pull request"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest",
+          "restful"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "scrum"
+        ],
+        "solution": "Scrum"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "unitarias",
+          "unit"
+        ],
+        "solution": "unitarias"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "autorizacion"
+        ],
+        "solution": "autorización"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "B": {
+        "answers": [
+          "backend",
+          "back"
+        ],
+        "solution": "backend"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http",
+          "https"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "index"
+        ],
+        "solution": "índex"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "linter"
+        ],
+        "solution": "linter"
+      },
+      "M": {
+        "answers": [
+          "mvc"
+        ],
+        "solution": "MVC"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "pullrequest",
+          "pr"
+        ],
+        "solution": "pull request"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest",
+          "restful"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "scrum"
+        ],
+        "solution": "Scrum"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "unitaries",
+          "unit"
+        ],
+        "solution": "unitàries"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "autoritzacio"
+        ],
+        "solution": "autorització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "B": {
+        "answers": [
+          "backend",
+          "back"
+        ],
+        "solution": "backend"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http",
+          "https"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "index"
+        ],
+        "solution": "index"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "linter"
+        ],
+        "solution": "linter"
+      },
+      "M": {
+        "answers": [
+          "mvc"
+        ],
+        "solution": "MVC"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "pullrequest",
+          "pr"
+        ],
+        "solution": "pull request"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest",
+          "restful"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "scrum"
+        ],
+        "solution": "Scrum"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "unit"
+        ],
+        "solution": "unit"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "authorization"
+        ],
+        "solution": "authorization"
+      }
+    }
+  },
+  "pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "binaria",
+          "binary"
+        ],
+        "solution": "binaria"
+      },
+      "C": {
+        "answers": [
+          "ci",
+          "cicd"
+        ],
+        "solution": "CI"
+      },
+      "D": {
+        "answers": [
+          "dockerfile"
+        ],
+        "solution": "Dockerfile"
+      },
+      "E": {
+        "answers": [
+          "eventloop"
+        ],
+        "solution": "event loop"
+      },
+      "F": {
+        "answers": [
+          "factory"
+        ],
+        "solution": "factory"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "idempotente",
+          "idempotent"
+        ],
+        "solution": "idempotente"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "microservicios",
+          "microservices"
+        ],
+        "solution": "microservicios"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "Ñ": {
+        "answers": [
+          "tamano"
+        ],
+        "solution": "tamaño"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "promise",
+          "promesa"
+        ],
+        "solution": "promise"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "solid"
+        ],
+        "solution": "SOLID"
+      },
+      "T": {
+        "answers": [
+          "terraform"
+        ],
+        "solution": "Terraform"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "layer"
+        ],
+        "solution": "layer"
+      },
+      "Z": {
+        "answers": [
+          "memoizacion",
+          "memoization"
+        ],
+        "solution": "memoización"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "binaria",
+          "binary"
+        ],
+        "solution": "binària"
+      },
+      "C": {
+        "answers": [
+          "ci",
+          "cicd"
+        ],
+        "solution": "CI"
+      },
+      "D": {
+        "answers": [
+          "dockerfile"
+        ],
+        "solution": "Dockerfile"
+      },
+      "E": {
+        "answers": [
+          "eventloop"
+        ],
+        "solution": "event loop"
+      },
+      "F": {
+        "answers": [
+          "factory"
+        ],
+        "solution": "factory"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "idempotent"
+        ],
+        "solution": "idempotent"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "microserveis",
+          "microservices"
+        ],
+        "solution": "microserveis"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "promise",
+          "promesa"
+        ],
+        "solution": "promise"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "solid"
+        ],
+        "solution": "SOLID"
+      },
+      "T": {
+        "answers": [
+          "terraform"
+        ],
+        "solution": "Terraform"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "layer"
+        ],
+        "solution": "layer"
+      },
+      "Z": {
+        "answers": [
+          "memoitzacio",
+          "memoization"
+        ],
+        "solution": "memoització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "binary"
+        ],
+        "solution": "binary"
+      },
+      "C": {
+        "answers": [
+          "ci",
+          "cicd"
+        ],
+        "solution": "CI"
+      },
+      "D": {
+        "answers": [
+          "dockerfile"
+        ],
+        "solution": "Dockerfile"
+      },
+      "E": {
+        "answers": [
+          "eventloop"
+        ],
+        "solution": "event loop"
+      },
+      "F": {
+        "answers": [
+          "factory"
+        ],
+        "solution": "factory"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "idempotent"
+        ],
+        "solution": "idempotent"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "microservices"
+        ],
+        "solution": "microservices"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "promise"
+        ],
+        "solution": "promise"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "solid"
+        ],
+        "solution": "SOLID"
+      },
+      "T": {
+        "answers": [
+          "terraform"
+        ],
+        "solution": "Terraform"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "layer"
+        ],
+        "solution": "layer"
+      },
+      "Z": {
+        "answers": [
+          "memoization"
+        ],
+        "solution": "memoization"
+      }
+    }
+  },
+  "cyber-basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "antivirus"
+        ],
+        "solution": "antivirus"
+      },
+      "B": {
+        "answers": [
+          "backup"
+        ],
+        "solution": "backup"
+      },
+      "C": {
+        "answers": [
+          "cifrado"
+        ],
+        "solution": "cifrado"
+      },
+      "D": {
+        "answers": [
+          "ddos"
+        ],
+        "solution": "DDoS"
+      },
+      "E": {
+        "answers": [
+          "etico"
+        ],
+        "solution": "ético"
+      },
+      "F": {
+        "answers": [
+          "firewall"
+        ],
+        "solution": "firewall"
+      },
+      "G": {
+        "answers": [
+          "gusano"
+        ],
+        "solution": "gusano"
+      },
+      "H": {
+        "answers": [
+          "https"
+        ],
+        "solution": "HTTPS"
+      },
+      "I": {
+        "answers": [
+          "incognito"
+        ],
+        "solution": "incógnito"
+      },
+      "J": {
+        "answers": [
+          "jailbreak"
+        ],
+        "solution": "jailbreak"
+      },
+      "K": {
+        "answers": [
+          "keylogger"
+        ],
+        "solution": "keylogger"
+      },
+      "L": {
+        "answers": [
+          "log",
+          "logs"
+        ],
+        "solution": "log"
+      },
+      "M": {
+        "answers": [
+          "malware"
+        ],
+        "solution": "malware"
+      },
+      "N": {
+        "answers": [
+          "nube"
+        ],
+        "solution": "nube"
+      },
+      "Ñ": {
+        "answers": [
+          "contrasena"
+        ],
+        "solution": "contraseña"
+      },
+      "O": {
+        "answers": [
+          "otp"
+        ],
+        "solution": "OTP"
+      },
+      "P": {
+        "answers": [
+          "phishing"
+        ],
+        "solution": "phishing"
+      },
+      "Q": {
+        "answers": [
+          "qr"
+        ],
+        "solution": "QR"
+      },
+      "R": {
+        "answers": [
+          "ransomware"
+        ],
+        "solution": "ransomware"
+      },
+      "S": {
+        "answers": [
+          "spam"
+        ],
+        "solution": "spam"
+      },
+      "T": {
+        "answers": [
+          "troyano"
+        ],
+        "solution": "troyano"
+      },
+      "U": {
+        "answers": [
+          "usb"
+        ],
+        "solution": "USB"
+      },
+      "V": {
+        "answers": [
+          "vpn"
+        ],
+        "solution": "VPN"
+      },
+      "W": {
+        "answers": [
+          "wifi"
+        ],
+        "solution": "wifi"
+      },
+      "X": {
+        "answers": [
+          "extorsion"
+        ],
+        "solution": "extorsión"
+      },
+      "Y": {
+        "answers": [
+          "spyware"
+        ],
+        "solution": "spyware"
+      },
+      "Z": {
+        "answers": [
+          "zombi",
+          "zombie"
+        ],
+        "solution": "zombi"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "antivirus"
+        ],
+        "solution": "antivirus"
+      },
+      "B": {
+        "answers": [
+          "backup"
+        ],
+        "solution": "backup"
+      },
+      "C": {
+        "answers": [
+          "criptografia"
+        ],
+        "solution": "criptografia"
+      },
+      "D": {
+        "answers": [
+          "ddos"
+        ],
+        "solution": "DDoS"
+      },
+      "E": {
+        "answers": [
+          "etic"
+        ],
+        "solution": "ètic"
+      },
+      "F": {
+        "answers": [
+          "firewall"
+        ],
+        "solution": "firewall"
+      },
+      "G": {
+        "answers": [
+          "gestor"
+        ],
+        "solution": "gestor"
+      },
+      "H": {
+        "answers": [
+          "https"
+        ],
+        "solution": "HTTPS"
+      },
+      "I": {
+        "answers": [
+          "incognit"
+        ],
+        "solution": "incògnit"
+      },
+      "J": {
+        "answers": [
+          "jailbreak"
+        ],
+        "solution": "jailbreak"
+      },
+      "K": {
+        "answers": [
+          "keylogger"
+        ],
+        "solution": "keylogger"
+      },
+      "L": {
+        "answers": [
+          "log",
+          "logs"
+        ],
+        "solution": "log"
+      },
+      "M": {
+        "answers": [
+          "malware"
+        ],
+        "solution": "malware"
+      },
+      "N": {
+        "answers": [
+          "nuvol"
+        ],
+        "solution": "núvol"
+      },
+      "O": {
+        "answers": [
+          "otp"
+        ],
+        "solution": "OTP"
+      },
+      "P": {
+        "answers": [
+          "phishing"
+        ],
+        "solution": "phishing"
+      },
+      "Q": {
+        "answers": [
+          "qr"
+        ],
+        "solution": "QR"
+      },
+      "R": {
+        "answers": [
+          "ransomware"
+        ],
+        "solution": "ransomware"
+      },
+      "S": {
+        "answers": [
+          "spam"
+        ],
+        "solution": "spam"
+      },
+      "T": {
+        "answers": [
+          "troia"
+        ],
+        "solution": "troià"
+      },
+      "U": {
+        "answers": [
+          "usb"
+        ],
+        "solution": "USB"
+      },
+      "V": {
+        "answers": [
+          "vpn"
+        ],
+        "solution": "VPN"
+      },
+      "W": {
+        "answers": [
+          "wifi"
+        ],
+        "solution": "wifi"
+      },
+      "X": {
+        "answers": [
+          "extorsio"
+        ],
+        "solution": "extorsió"
+      },
+      "Y": {
+        "answers": [
+          "spyware"
+        ],
+        "solution": "spyware"
+      },
+      "Z": {
+        "answers": [
+          "zombi",
+          "zombie"
+        ],
+        "solution": "zombi"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "antivirus"
+        ],
+        "solution": "antivirus"
+      },
+      "B": {
+        "answers": [
+          "backup"
+        ],
+        "solution": "backup"
+      },
+      "C": {
+        "answers": [
+          "cryptography"
+        ],
+        "solution": "cryptography"
+      },
+      "D": {
+        "answers": [
+          "ddos"
+        ],
+        "solution": "DDoS"
+      },
+      "E": {
+        "answers": [
+          "ethical"
+        ],
+        "solution": "ethical"
+      },
+      "F": {
+        "answers": [
+          "firewall"
+        ],
+        "solution": "firewall"
+      },
+      "G": {
+        "answers": [
+          "guest"
+        ],
+        "solution": "guest"
+      },
+      "H": {
+        "answers": [
+          "https"
+        ],
+        "solution": "HTTPS"
+      },
+      "I": {
+        "answers": [
+          "incognito"
+        ],
+        "solution": "incognito"
+      },
+      "J": {
+        "answers": [
+          "jailbreak"
+        ],
+        "solution": "jailbreak"
+      },
+      "K": {
+        "answers": [
+          "keylogger"
+        ],
+        "solution": "keylogger"
+      },
+      "L": {
+        "answers": [
+          "log",
+          "logs"
+        ],
+        "solution": "log"
+      },
+      "M": {
+        "answers": [
+          "malware"
+        ],
+        "solution": "malware"
+      },
+      "N": {
+        "answers": [
+          "network"
+        ],
+        "solution": "network"
+      },
+      "O": {
+        "answers": [
+          "otp"
+        ],
+        "solution": "OTP"
+      },
+      "P": {
+        "answers": [
+          "phishing"
+        ],
+        "solution": "phishing"
+      },
+      "Q": {
+        "answers": [
+          "qr"
+        ],
+        "solution": "QR"
+      },
+      "R": {
+        "answers": [
+          "ransomware"
+        ],
+        "solution": "ransomware"
+      },
+      "S": {
+        "answers": [
+          "spam"
+        ],
+        "solution": "spam"
+      },
+      "T": {
+        "answers": [
+          "trojan"
+        ],
+        "solution": "trojan"
+      },
+      "U": {
+        "answers": [
+          "usb"
+        ],
+        "solution": "USB"
+      },
+      "V": {
+        "answers": [
+          "vpn"
+        ],
+        "solution": "VPN"
+      },
+      "W": {
+        "answers": [
+          "wifi"
+        ],
+        "solution": "wifi"
+      },
+      "X": {
+        "answers": [
+          "extortion"
+        ],
+        "solution": "extortion"
+      },
+      "Y": {
+        "answers": [
+          "spyware"
+        ],
+        "solution": "spyware"
+      },
+      "Z": {
+        "answers": [
+          "zombie",
+          "zombi"
+        ],
+        "solution": "zombie"
+      }
+    }
+  },
+  "cyber-junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "autenticacion"
+        ],
+        "solution": "autenticación"
+      },
+      "B": {
+        "answers": [
+          "biometria"
+        ],
+        "solution": "biometría"
+      },
+      "C": {
+        "answers": [
+          "certificado"
+        ],
+        "solution": "certificado"
+      },
+      "D": {
+        "answers": [
+          "darkweb"
+        ],
+        "solution": "dark web"
+      },
+      "E": {
+        "answers": [
+          "escalada"
+        ],
+        "solution": "escalada"
+      },
+      "F": {
+        "answers": [
+          "firmware"
+        ],
+        "solution": "firmware"
+      },
+      "G": {
+        "answers": [
+          "gestor"
+        ],
+        "solution": "gestor"
+      },
+      "H": {
+        "answers": [
+          "hacktivista"
+        ],
+        "solution": "hacktivista"
+      },
+      "I": {
+        "answers": [
+          "iot"
+        ],
+        "solution": "IoT"
+      },
+      "J": {
+        "answers": [
+          "juicejacking"
+        ],
+        "solution": "juicejacking"
+      },
+      "K": {
+        "answers": [
+          "kali",
+          "kalilinux"
+        ],
+        "solution": "Kali"
+      },
+      "L": {
+        "answers": [
+          "leak"
+        ],
+        "solution": "leak"
+      },
+      "M": {
+        "answers": [
+          "mfa"
+        ],
+        "solution": "MFA"
+      },
+      "N": {
+        "answers": [
+          "nfc"
+        ],
+        "solution": "NFC"
+      },
+      "Ñ": {
+        "answers": [
+          "engano"
+        ],
+        "solution": "engaño"
+      },
+      "O": {
+        "answers": [
+          "osint"
+        ],
+        "solution": "OSINT"
+      },
+      "P": {
+        "answers": [
+          "parche"
+        ],
+        "solution": "parche"
+      },
+      "Q": {
+        "answers": [
+          "quidproquo"
+        ],
+        "solution": "quid pro quo"
+      },
+      "R": {
+        "answers": [
+          "redteam"
+        ],
+        "solution": "red team"
+      },
+      "S": {
+        "answers": [
+          "smishing"
+        ],
+        "solution": "smishing"
+      },
+      "T": {
+        "answers": [
+          "tor"
+        ],
+        "solution": "Tor"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "vulnerabilidad"
+        ],
+        "solution": "vulnerabilidad"
+      },
+      "W": {
+        "answers": [
+          "whaling"
+        ],
+        "solution": "whaling"
+      },
+      "X": {
+        "answers": [
+          "sandbox"
+        ],
+        "solution": "sandbox"
+      },
+      "Y": {
+        "answers": [
+          "yara"
+        ],
+        "solution": "YARA"
+      },
+      "Z": {
+        "answers": [
+          "zerotrust"
+        ],
+        "solution": "zero trust"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "autenticacio"
+        ],
+        "solution": "autenticació"
+      },
+      "B": {
+        "answers": [
+          "biometria"
+        ],
+        "solution": "biometria"
+      },
+      "C": {
+        "answers": [
+          "certificat"
+        ],
+        "solution": "certificat"
+      },
+      "D": {
+        "answers": [
+          "darkweb"
+        ],
+        "solution": "dark web"
+      },
+      "E": {
+        "answers": [
+          "escalada"
+        ],
+        "solution": "escalada"
+      },
+      "F": {
+        "answers": [
+          "firmware"
+        ],
+        "solution": "firmware"
+      },
+      "G": {
+        "answers": [
+          "guest"
+        ],
+        "solution": "guest"
+      },
+      "H": {
+        "answers": [
+          "hacktivista"
+        ],
+        "solution": "hacktivista"
+      },
+      "I": {
+        "answers": [
+          "iot"
+        ],
+        "solution": "IoT"
+      },
+      "J": {
+        "answers": [
+          "juicejacking"
+        ],
+        "solution": "juicejacking"
+      },
+      "K": {
+        "answers": [
+          "kali",
+          "kalilinux"
+        ],
+        "solution": "Kali"
+      },
+      "L": {
+        "answers": [
+          "leak"
+        ],
+        "solution": "leak"
+      },
+      "M": {
+        "answers": [
+          "mfa"
+        ],
+        "solution": "MFA"
+      },
+      "N": {
+        "answers": [
+          "nfc"
+        ],
+        "solution": "NFC"
+      },
+      "O": {
+        "answers": [
+          "osint"
+        ],
+        "solution": "OSINT"
+      },
+      "P": {
+        "answers": [
+          "pegat"
+        ],
+        "solution": "pegat"
+      },
+      "Q": {
+        "answers": [
+          "quidproquo"
+        ],
+        "solution": "quid pro quo"
+      },
+      "R": {
+        "answers": [
+          "redteam"
+        ],
+        "solution": "red team"
+      },
+      "S": {
+        "answers": [
+          "smishing"
+        ],
+        "solution": "smishing"
+      },
+      "T": {
+        "answers": [
+          "tor"
+        ],
+        "solution": "Tor"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "vulnerabilitat"
+        ],
+        "solution": "vulnerabilitat"
+      },
+      "W": {
+        "answers": [
+          "whaling"
+        ],
+        "solution": "whaling"
+      },
+      "X": {
+        "answers": [
+          "sandbox"
+        ],
+        "solution": "sandbox"
+      },
+      "Y": {
+        "answers": [
+          "yara"
+        ],
+        "solution": "YARA"
+      },
+      "Z": {
+        "answers": [
+          "zerotrust"
+        ],
+        "solution": "zero trust"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "authentication"
+        ],
+        "solution": "authentication"
+      },
+      "B": {
+        "answers": [
+          "biometrics"
+        ],
+        "solution": "biometrics"
+      },
+      "C": {
+        "answers": [
+          "certificate"
+        ],
+        "solution": "certificate"
+      },
+      "D": {
+        "answers": [
+          "darkweb"
+        ],
+        "solution": "dark web"
+      },
+      "E": {
+        "answers": [
+          "escalation"
+        ],
+        "solution": "escalation"
+      },
+      "F": {
+        "answers": [
+          "firmware"
+        ],
+        "solution": "firmware"
+      },
+      "G": {
+        "answers": [
+          "greyhat",
+          "grayhat",
+          "grey",
+          "gray"
+        ],
+        "solution": "grey hat"
+      },
+      "H": {
+        "answers": [
+          "hacktivist"
+        ],
+        "solution": "hacktivist"
+      },
+      "I": {
+        "answers": [
+          "iot"
+        ],
+        "solution": "IoT"
+      },
+      "J": {
+        "answers": [
+          "juicejacking"
+        ],
+        "solution": "juicejacking"
+      },
+      "K": {
+        "answers": [
+          "kali",
+          "kalilinux"
+        ],
+        "solution": "Kali"
+      },
+      "L": {
+        "answers": [
+          "leak"
+        ],
+        "solution": "leak"
+      },
+      "M": {
+        "answers": [
+          "mfa"
+        ],
+        "solution": "MFA"
+      },
+      "N": {
+        "answers": [
+          "nfc"
+        ],
+        "solution": "NFC"
+      },
+      "O": {
+        "answers": [
+          "osint"
+        ],
+        "solution": "OSINT"
+      },
+      "P": {
+        "answers": [
+          "patch"
+        ],
+        "solution": "patch"
+      },
+      "Q": {
+        "answers": [
+          "quidproquo"
+        ],
+        "solution": "quid pro quo"
+      },
+      "R": {
+        "answers": [
+          "redteam"
+        ],
+        "solution": "red team"
+      },
+      "S": {
+        "answers": [
+          "smishing"
+        ],
+        "solution": "smishing"
+      },
+      "T": {
+        "answers": [
+          "tor"
+        ],
+        "solution": "Tor"
+      },
+      "U": {
+        "answers": [
+          "url"
+        ],
+        "solution": "URL"
+      },
+      "V": {
+        "answers": [
+          "vulnerability"
+        ],
+        "solution": "vulnerability"
+      },
+      "W": {
+        "answers": [
+          "whaling"
+        ],
+        "solution": "whaling"
+      },
+      "X": {
+        "answers": [
+          "sandbox"
+        ],
+        "solution": "sandbox"
+      },
+      "Y": {
+        "answers": [
+          "yara"
+        ],
+        "solution": "YARA"
+      },
+      "Z": {
+        "answers": [
+          "zerotrust"
+        ],
+        "solution": "zero trust"
+      }
+    }
+  },
+  "cyber-pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "aes"
+        ],
+        "solution": "AES"
+      },
+      "B": {
+        "answers": [
+          "botnet"
+        ],
+        "solution": "botnet"
+      },
+      "C": {
+        "answers": [
+          "cve"
+        ],
+        "solution": "CVE"
+      },
+      "D": {
+        "answers": [
+          "dmz"
+        ],
+        "solution": "DMZ"
+      },
+      "E": {
+        "answers": [
+          "exploit"
+        ],
+        "solution": "exploit"
+      },
+      "F": {
+        "answers": [
+          "fuerzabruta"
+        ],
+        "solution": "fuerza bruta"
+      },
+      "G": {
+        "answers": [
+          "gdpr"
+        ],
+        "solution": "GDPR"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "ids"
+        ],
+        "solution": "IDS"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kerberos"
+        ],
+        "solution": "Kerberos"
+      },
+      "L": {
+        "answers": [
+          "ldap"
+        ],
+        "solution": "LDAP"
+      },
+      "M": {
+        "answers": [
+          "mitm"
+        ],
+        "solution": "MitM"
+      },
+      "N": {
+        "answers": [
+          "nmap"
+        ],
+        "solution": "Nmap"
+      },
+      "Ñ": {
+        "answers": [
+          "senuelo"
+        ],
+        "solution": "señuelo"
+      },
+      "O": {
+        "answers": [
+          "owasp"
+        ],
+        "solution": "OWASP"
+      },
+      "P": {
+        "answers": [
+          "pentest",
+          "pentesting"
+        ],
+        "solution": "pentest"
+      },
+      "Q": {
+        "answers": [
+          "quishing"
+        ],
+        "solution": "quishing"
+      },
+      "R": {
+        "answers": [
+          "rootkit"
+        ],
+        "solution": "rootkit"
+      },
+      "S": {
+        "answers": [
+          "sqlinjection",
+          "sqli"
+        ],
+        "solution": "SQL injection"
+      },
+      "T": {
+        "answers": [
+          "tls"
+        ],
+        "solution": "TLS"
+      },
+      "U": {
+        "answers": [
+          "u2f"
+        ],
+        "solution": "U2F"
+      },
+      "V": {
+        "answers": [
+          "vishing"
+        ],
+        "solution": "vishing"
+      },
+      "W": {
+        "answers": [
+          "waf"
+        ],
+        "solution": "WAF"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "payload"
+        ],
+        "solution": "payload"
+      },
+      "Z": {
+        "answers": [
+          "zeroday"
+        ],
+        "solution": "zero-day"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "aes"
+        ],
+        "solution": "AES"
+      },
+      "B": {
+        "answers": [
+          "botnet"
+        ],
+        "solution": "botnet"
+      },
+      "C": {
+        "answers": [
+          "cve"
+        ],
+        "solution": "CVE"
+      },
+      "D": {
+        "answers": [
+          "dmz"
+        ],
+        "solution": "DMZ"
+      },
+      "E": {
+        "answers": [
+          "exploit"
+        ],
+        "solution": "exploit"
+      },
+      "F": {
+        "answers": [
+          "forcabruta"
+        ],
+        "solution": "força bruta"
+      },
+      "G": {
+        "answers": [
+          "gdpr"
+        ],
+        "solution": "GDPR"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "ids"
+        ],
+        "solution": "IDS"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kerberos"
+        ],
+        "solution": "Kerberos"
+      },
+      "L": {
+        "answers": [
+          "ldap"
+        ],
+        "solution": "LDAP"
+      },
+      "M": {
+        "answers": [
+          "mitm"
+        ],
+        "solution": "MitM"
+      },
+      "N": {
+        "answers": [
+          "nmap"
+        ],
+        "solution": "Nmap"
+      },
+      "O": {
+        "answers": [
+          "owasp"
+        ],
+        "solution": "OWASP"
+      },
+      "P": {
+        "answers": [
+          "pentest",
+          "pentesting"
+        ],
+        "solution": "pentest"
+      },
+      "Q": {
+        "answers": [
+          "quishing"
+        ],
+        "solution": "quishing"
+      },
+      "R": {
+        "answers": [
+          "rootkit"
+        ],
+        "solution": "rootkit"
+      },
+      "S": {
+        "answers": [
+          "sqlinjection",
+          "sqli"
+        ],
+        "solution": "SQL injection"
+      },
+      "T": {
+        "answers": [
+          "tls"
+        ],
+        "solution": "TLS"
+      },
+      "U": {
+        "answers": [
+          "u2f"
+        ],
+        "solution": "U2F"
+      },
+      "V": {
+        "answers": [
+          "vishing"
+        ],
+        "solution": "vishing"
+      },
+      "W": {
+        "answers": [
+          "waf"
+        ],
+        "solution": "WAF"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "payload"
+        ],
+        "solution": "payload"
+      },
+      "Z": {
+        "answers": [
+          "zeroday"
+        ],
+        "solution": "zero-day"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "aes"
+        ],
+        "solution": "AES"
+      },
+      "B": {
+        "answers": [
+          "botnet"
+        ],
+        "solution": "botnet"
+      },
+      "C": {
+        "answers": [
+          "cve"
+        ],
+        "solution": "CVE"
+      },
+      "D": {
+        "answers": [
+          "dmz"
+        ],
+        "solution": "DMZ"
+      },
+      "E": {
+        "answers": [
+          "exploit"
+        ],
+        "solution": "exploit"
+      },
+      "F": {
+        "answers": [
+          "forensics"
+        ],
+        "solution": "forensics"
+      },
+      "G": {
+        "answers": [
+          "gdpr"
+        ],
+        "solution": "GDPR"
+      },
+      "H": {
+        "answers": [
+          "hash"
+        ],
+        "solution": "hash"
+      },
+      "I": {
+        "answers": [
+          "ids"
+        ],
+        "solution": "IDS"
+      },
+      "J": {
+        "answers": [
+          "jwt"
+        ],
+        "solution": "JWT"
+      },
+      "K": {
+        "answers": [
+          "kerberos"
+        ],
+        "solution": "Kerberos"
+      },
+      "L": {
+        "answers": [
+          "ldap"
+        ],
+        "solution": "LDAP"
+      },
+      "M": {
+        "answers": [
+          "mitm"
+        ],
+        "solution": "MitM"
+      },
+      "N": {
+        "answers": [
+          "nmap"
+        ],
+        "solution": "Nmap"
+      },
+      "O": {
+        "answers": [
+          "owasp"
+        ],
+        "solution": "OWASP"
+      },
+      "P": {
+        "answers": [
+          "pentest",
+          "pentesting"
+        ],
+        "solution": "pentest"
+      },
+      "Q": {
+        "answers": [
+          "quishing"
+        ],
+        "solution": "quishing"
+      },
+      "R": {
+        "answers": [
+          "rootkit"
+        ],
+        "solution": "rootkit"
+      },
+      "S": {
+        "answers": [
+          "sqlinjection",
+          "sqli"
+        ],
+        "solution": "SQL injection"
+      },
+      "T": {
+        "answers": [
+          "tls"
+        ],
+        "solution": "TLS"
+      },
+      "U": {
+        "answers": [
+          "u2f"
+        ],
+        "solution": "U2F"
+      },
+      "V": {
+        "answers": [
+          "vishing"
+        ],
+        "solution": "vishing"
+      },
+      "W": {
+        "answers": [
+          "waf"
+        ],
+        "solution": "WAF"
+      },
+      "X": {
+        "answers": [
+          "xss"
+        ],
+        "solution": "XSS"
+      },
+      "Y": {
+        "answers": [
+          "payload"
+        ],
+        "solution": "payload"
+      },
+      "Z": {
+        "answers": [
+          "zeroday"
+        ],
+        "solution": "zero-day"
+      }
+    }
+  },
+  "frontend-basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "accesibilidad"
+        ],
+        "solution": "accesibilidad"
+      },
+      "B": {
+        "answers": [
+          "boton"
+        ],
+        "solution": "botón"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "evento"
+        ],
+        "solution": "evento"
+      },
+      "F": {
+        "answers": [
+          "flexbox",
+          "flex"
+        ],
+        "solution": "Flexbox"
+      },
+      "G": {
+        "answers": [
+          "grid"
+        ],
+        "solution": "grid"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "input"
+        ],
+        "solution": "input"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kebab"
+        ],
+        "solution": "kebab"
+      },
+      "L": {
+        "answers": [
+          "link"
+        ],
+        "solution": "link"
+      },
+      "M": {
+        "answers": [
+          "menu"
+        ],
+        "solution": "menu"
+      },
+      "N": {
+        "answers": [
+          "nav"
+        ],
+        "solution": "nav"
+      },
+      "Ñ": {
+        "answers": [
+          "diseno"
+        ],
+        "solution": "diseño"
+      },
+      "O": {
+        "answers": [
+          "opacity"
+        ],
+        "solution": "opacity"
+      },
+      "P": {
+        "answers": [
+          "padding"
+        ],
+        "solution": "padding"
+      },
+      "Q": {
+        "answers": [
+          "blockquote"
+        ],
+        "solution": "blockquote"
+      },
+      "R": {
+        "answers": [
+          "responsive"
+        ],
+        "solution": "responsive"
+      },
+      "S": {
+        "answers": [
+          "src"
+        ],
+        "solution": "src"
+      },
+      "T": {
+        "answers": [
+          "tipografia"
+        ],
+        "solution": "tipografía"
+      },
+      "U": {
+        "answers": [
+          "ux"
+        ],
+        "solution": "UX"
+      },
+      "V": {
+        "answers": [
+          "vscode",
+          "visualstudiocode"
+        ],
+        "solution": "VS Code"
+      },
+      "W": {
+        "answers": [
+          "width"
+        ],
+        "solution": "width"
+      },
+      "X": {
+        "answers": [
+          "textalign"
+        ],
+        "solution": "text-align"
+      },
+      "Y": {
+        "answers": [
+          "display"
+        ],
+        "solution": "display"
+      },
+      "Z": {
+        "answers": [
+          "zoom"
+        ],
+        "solution": "zoom"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "accessibilitat"
+        ],
+        "solution": "accessibilitat"
+      },
+      "B": {
+        "answers": [
+          "boto"
+        ],
+        "solution": "botó"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "esdeveniment"
+        ],
+        "solution": "esdeveniment"
+      },
+      "F": {
+        "answers": [
+          "flexbox",
+          "flex"
+        ],
+        "solution": "Flexbox"
+      },
+      "G": {
+        "answers": [
+          "grid"
+        ],
+        "solution": "grid"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "input"
+        ],
+        "solution": "input"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kebab"
+        ],
+        "solution": "kebab"
+      },
+      "L": {
+        "answers": [
+          "link"
+        ],
+        "solution": "link"
+      },
+      "M": {
+        "answers": [
+          "menu"
+        ],
+        "solution": "menu"
+      },
+      "N": {
+        "answers": [
+          "nav"
+        ],
+        "solution": "nav"
+      },
+      "O": {
+        "answers": [
+          "opacity"
+        ],
+        "solution": "opacity"
+      },
+      "P": {
+        "answers": [
+          "padding"
+        ],
+        "solution": "padding"
+      },
+      "Q": {
+        "answers": [
+          "blockquote"
+        ],
+        "solution": "blockquote"
+      },
+      "R": {
+        "answers": [
+          "responsive"
+        ],
+        "solution": "responsive"
+      },
+      "S": {
+        "answers": [
+          "src"
+        ],
+        "solution": "src"
+      },
+      "T": {
+        "answers": [
+          "tipografia"
+        ],
+        "solution": "tipografia"
+      },
+      "U": {
+        "answers": [
+          "ux"
+        ],
+        "solution": "UX"
+      },
+      "V": {
+        "answers": [
+          "vscode",
+          "visualstudiocode"
+        ],
+        "solution": "VS Code"
+      },
+      "W": {
+        "answers": [
+          "width"
+        ],
+        "solution": "width"
+      },
+      "X": {
+        "answers": [
+          "textalign"
+        ],
+        "solution": "text-align"
+      },
+      "Y": {
+        "answers": [
+          "display"
+        ],
+        "solution": "display"
+      },
+      "Z": {
+        "answers": [
+          "zoom"
+        ],
+        "solution": "zoom"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "accessibility"
+        ],
+        "solution": "accessibility"
+      },
+      "B": {
+        "answers": [
+          "button"
+        ],
+        "solution": "button"
+      },
+      "C": {
+        "answers": [
+          "css"
+        ],
+        "solution": "CSS"
+      },
+      "D": {
+        "answers": [
+          "dom"
+        ],
+        "solution": "DOM"
+      },
+      "E": {
+        "answers": [
+          "event"
+        ],
+        "solution": "event"
+      },
+      "F": {
+        "answers": [
+          "flexbox",
+          "flex"
+        ],
+        "solution": "Flexbox"
+      },
+      "G": {
+        "answers": [
+          "grid"
+        ],
+        "solution": "grid"
+      },
+      "H": {
+        "answers": [
+          "html"
+        ],
+        "solution": "HTML"
+      },
+      "I": {
+        "answers": [
+          "input"
+        ],
+        "solution": "input"
+      },
+      "J": {
+        "answers": [
+          "javascript",
+          "js"
+        ],
+        "solution": "JavaScript"
+      },
+      "K": {
+        "answers": [
+          "kebab"
+        ],
+        "solution": "kebab"
+      },
+      "L": {
+        "answers": [
+          "link"
+        ],
+        "solution": "link"
+      },
+      "M": {
+        "answers": [
+          "menu"
+        ],
+        "solution": "menu"
+      },
+      "N": {
+        "answers": [
+          "nav"
+        ],
+        "solution": "nav"
+      },
+      "O": {
+        "answers": [
+          "opacity"
+        ],
+        "solution": "opacity"
+      },
+      "P": {
+        "answers": [
+          "padding"
+        ],
+        "solution": "padding"
+      },
+      "Q": {
+        "answers": [
+          "blockquote"
+        ],
+        "solution": "blockquote"
+      },
+      "R": {
+        "answers": [
+          "responsive"
+        ],
+        "solution": "responsive"
+      },
+      "S": {
+        "answers": [
+          "src"
+        ],
+        "solution": "src"
+      },
+      "T": {
+        "answers": [
+          "typography"
+        ],
+        "solution": "typography"
+      },
+      "U": {
+        "answers": [
+          "ux"
+        ],
+        "solution": "UX"
+      },
+      "V": {
+        "answers": [
+          "vscode",
+          "visualstudiocode"
+        ],
+        "solution": "VS Code"
+      },
+      "W": {
+        "answers": [
+          "width"
+        ],
+        "solution": "width"
+      },
+      "X": {
+        "answers": [
+          "textalign"
+        ],
+        "solution": "text-align"
+      },
+      "Y": {
+        "answers": [
+          "display"
+        ],
+        "solution": "display"
+      },
+      "Z": {
+        "answers": [
+          "zoom"
+        ],
+        "solution": "zoom"
+      }
+    }
+  },
+  "frontend-junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "alt"
+        ],
+        "solution": "alt"
+      },
+      "B": {
+        "answers": [
+          "bootstrap"
+        ],
+        "solution": "Bootstrap"
+      },
+      "C": {
+        "answers": [
+          "componente"
+        ],
+        "solution": "componente"
+      },
+      "D": {
+        "answers": [
+          "devtools"
+        ],
+        "solution": "DevTools"
+      },
+      "E": {
+        "answers": [
+          "export"
+        ],
+        "solution": "export"
+      },
+      "F": {
+        "answers": [
+          "favicon"
+        ],
+        "solution": "favicon"
+      },
+      "G": {
+        "answers": [
+          "gradient"
+        ],
+        "solution": "gradient"
+      },
+      "H": {
+        "answers": [
+          "hover"
+        ],
+        "solution": "hover"
+      },
+      "I": {
+        "answers": [
+          "import"
+        ],
+        "solution": "import"
+      },
+      "J": {
+        "answers": [
+          "jest"
+        ],
+        "solution": "Jest"
+      },
+      "K": {
+        "answers": [
+          "key"
+        ],
+        "solution": "key"
+      },
+      "L": {
+        "answers": [
+          "localstorage"
+        ],
+        "solution": "localStorage"
+      },
+      "M": {
+        "answers": [
+          "margin"
+        ],
+        "solution": "margin"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "Ñ": {
+        "answers": [
+          "tamano"
+        ],
+        "solution": "tamaño"
+      },
+      "O": {
+        "answers": [
+          "onclick"
+        ],
+        "solution": "onClick"
+      },
+      "P": {
+        "answers": [
+          "placeholder"
+        ],
+        "solution": "placeholder"
+      },
+      "Q": {
+        "answers": [
+          "jquery"
+        ],
+        "solution": "jQuery"
+      },
+      "R": {
+        "answers": [
+          "react"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sass"
+        ],
+        "solution": "Sass"
+      },
+      "T": {
+        "answers": [
+          "tailwind",
+          "tailwindcss"
+        ],
+        "solution": "Tailwind"
+      },
+      "U": {
+        "answers": [
+          "useeffect"
+        ],
+        "solution": "useEffect"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "webp"
+        ],
+        "solution": "WebP"
+      },
+      "X": {
+        "answers": [
+          "maxwidth"
+        ],
+        "solution": "max-width"
+      },
+      "Y": {
+        "answers": [
+          "layout"
+        ],
+        "solution": "layout"
+      },
+      "Z": {
+        "answers": [
+          "backgroundsize"
+        ],
+        "solution": "background-size"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "alt"
+        ],
+        "solution": "alt"
+      },
+      "B": {
+        "answers": [
+          "bootstrap"
+        ],
+        "solution": "Bootstrap"
+      },
+      "C": {
+        "answers": [
+          "component"
+        ],
+        "solution": "component"
+      },
+      "D": {
+        "answers": [
+          "devtools"
+        ],
+        "solution": "DevTools"
+      },
+      "E": {
+        "answers": [
+          "export"
+        ],
+        "solution": "export"
+      },
+      "F": {
+        "answers": [
+          "favicon"
+        ],
+        "solution": "favicon"
+      },
+      "G": {
+        "answers": [
+          "gradient"
+        ],
+        "solution": "gradient"
+      },
+      "H": {
+        "answers": [
+          "hover"
+        ],
+        "solution": "hover"
+      },
+      "I": {
+        "answers": [
+          "import"
+        ],
+        "solution": "import"
+      },
+      "J": {
+        "answers": [
+          "jest"
+        ],
+        "solution": "Jest"
+      },
+      "K": {
+        "answers": [
+          "key"
+        ],
+        "solution": "key"
+      },
+      "L": {
+        "answers": [
+          "localstorage"
+        ],
+        "solution": "localStorage"
+      },
+      "M": {
+        "answers": [
+          "margin"
+        ],
+        "solution": "margin"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "O": {
+        "answers": [
+          "onclick"
+        ],
+        "solution": "onClick"
+      },
+      "P": {
+        "answers": [
+          "placeholder"
+        ],
+        "solution": "placeholder"
+      },
+      "Q": {
+        "answers": [
+          "jquery"
+        ],
+        "solution": "jQuery"
+      },
+      "R": {
+        "answers": [
+          "react"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sass"
+        ],
+        "solution": "Sass"
+      },
+      "T": {
+        "answers": [
+          "tailwind",
+          "tailwindcss"
+        ],
+        "solution": "Tailwind"
+      },
+      "U": {
+        "answers": [
+          "useeffect"
+        ],
+        "solution": "useEffect"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "webp"
+        ],
+        "solution": "WebP"
+      },
+      "X": {
+        "answers": [
+          "maxwidth"
+        ],
+        "solution": "max-width"
+      },
+      "Y": {
+        "answers": [
+          "layout"
+        ],
+        "solution": "layout"
+      },
+      "Z": {
+        "answers": [
+          "backgroundsize"
+        ],
+        "solution": "background-size"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "alt"
+        ],
+        "solution": "alt"
+      },
+      "B": {
+        "answers": [
+          "bootstrap"
+        ],
+        "solution": "Bootstrap"
+      },
+      "C": {
+        "answers": [
+          "component"
+        ],
+        "solution": "component"
+      },
+      "D": {
+        "answers": [
+          "devtools"
+        ],
+        "solution": "DevTools"
+      },
+      "E": {
+        "answers": [
+          "export"
+        ],
+        "solution": "export"
+      },
+      "F": {
+        "answers": [
+          "favicon"
+        ],
+        "solution": "favicon"
+      },
+      "G": {
+        "answers": [
+          "gradient"
+        ],
+        "solution": "gradient"
+      },
+      "H": {
+        "answers": [
+          "hover"
+        ],
+        "solution": "hover"
+      },
+      "I": {
+        "answers": [
+          "import"
+        ],
+        "solution": "import"
+      },
+      "J": {
+        "answers": [
+          "jest"
+        ],
+        "solution": "Jest"
+      },
+      "K": {
+        "answers": [
+          "key"
+        ],
+        "solution": "key"
+      },
+      "L": {
+        "answers": [
+          "localstorage"
+        ],
+        "solution": "localStorage"
+      },
+      "M": {
+        "answers": [
+          "margin"
+        ],
+        "solution": "margin"
+      },
+      "N": {
+        "answers": [
+          "npm"
+        ],
+        "solution": "npm"
+      },
+      "O": {
+        "answers": [
+          "onclick"
+        ],
+        "solution": "onClick"
+      },
+      "P": {
+        "answers": [
+          "placeholder"
+        ],
+        "solution": "placeholder"
+      },
+      "Q": {
+        "answers": [
+          "jquery"
+        ],
+        "solution": "jQuery"
+      },
+      "R": {
+        "answers": [
+          "react"
+        ],
+        "solution": "React"
+      },
+      "S": {
+        "answers": [
+          "sass"
+        ],
+        "solution": "Sass"
+      },
+      "T": {
+        "answers": [
+          "tailwind",
+          "tailwindcss"
+        ],
+        "solution": "Tailwind"
+      },
+      "U": {
+        "answers": [
+          "useeffect"
+        ],
+        "solution": "useEffect"
+      },
+      "V": {
+        "answers": [
+          "vite"
+        ],
+        "solution": "Vite"
+      },
+      "W": {
+        "answers": [
+          "webp"
+        ],
+        "solution": "WebP"
+      },
+      "X": {
+        "answers": [
+          "maxwidth"
+        ],
+        "solution": "max-width"
+      },
+      "Y": {
+        "answers": [
+          "layout"
+        ],
+        "solution": "layout"
+      },
+      "Z": {
+        "answers": [
+          "backgroundsize"
+        ],
+        "solution": "background-size"
+      }
+    }
+  },
+  "frontend-pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "aria"
+        ],
+        "solution": "ARIA"
+      },
+      "B": {
+        "answers": [
+          "breakpoint"
+        ],
+        "solution": "breakpoint"
+      },
+      "C": {
+        "answers": [
+          "cls"
+        ],
+        "solution": "CLS"
+      },
+      "D": {
+        "answers": [
+          "debounce"
+        ],
+        "solution": "debounce"
+      },
+      "E": {
+        "answers": [
+          "eslint"
+        ],
+        "solution": "ESLint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "gap"
+        ],
+        "solution": "gap"
+      },
+      "H": {
+        "answers": [
+          "hook",
+          "hooks"
+        ],
+        "solution": "hook"
+      },
+      "I": {
+        "answers": [
+          "iframe"
+        ],
+        "solution": "iframe"
+      },
+      "J": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "K": {
+        "answers": [
+          "keyframes"
+        ],
+        "solution": "@keyframes"
+      },
+      "L": {
+        "answers": [
+          "lazyloading"
+        ],
+        "solution": "lazy loading"
+      },
+      "M": {
+        "answers": [
+          "mediaquery",
+          "mediaqueries"
+        ],
+        "solution": "media query"
+      },
+      "N": {
+        "answers": [
+          "nextjs",
+          "next"
+        ],
+        "solution": "Next.js"
+      },
+      "Ñ": {
+        "answers": [
+          "anadir"
+        ],
+        "solution": "añadir"
+      },
+      "O": {
+        "answers": [
+          "overflow"
+        ],
+        "solution": "overflow"
+      },
+      "P": {
+        "answers": [
+          "props",
+          "prop"
+        ],
+        "solution": "props"
+      },
+      "Q": {
+        "answers": [
+          "queryselector"
+        ],
+        "solution": "querySelector"
+      },
+      "R": {
+        "answers": [
+          "rem"
+        ],
+        "solution": "rem"
+      },
+      "S": {
+        "answers": [
+          "semantico"
+        ],
+        "solution": "semántico"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "usestate"
+        ],
+        "solution": "useState"
+      },
+      "V": {
+        "answers": [
+          "viewport"
+        ],
+        "solution": "viewport"
+      },
+      "W": {
+        "answers": [
+          "wcag"
+        ],
+        "solution": "WCAG"
+      },
+      "X": {
+        "answers": [
+          "boxshadow"
+        ],
+        "solution": "box-shadow"
+      },
+      "Y": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "Z": {
+        "answers": [
+          "zindex"
+        ],
+        "solution": "z-index"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "aria"
+        ],
+        "solution": "ARIA"
+      },
+      "B": {
+        "answers": [
+          "breakpoint"
+        ],
+        "solution": "breakpoint"
+      },
+      "C": {
+        "answers": [
+          "cls"
+        ],
+        "solution": "CLS"
+      },
+      "D": {
+        "answers": [
+          "debounce"
+        ],
+        "solution": "debounce"
+      },
+      "E": {
+        "answers": [
+          "eslint"
+        ],
+        "solution": "ESLint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "gap"
+        ],
+        "solution": "gap"
+      },
+      "H": {
+        "answers": [
+          "hook",
+          "hooks"
+        ],
+        "solution": "hook"
+      },
+      "I": {
+        "answers": [
+          "iframe"
+        ],
+        "solution": "iframe"
+      },
+      "J": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "K": {
+        "answers": [
+          "keyframes"
+        ],
+        "solution": "@keyframes"
+      },
+      "L": {
+        "answers": [
+          "lazyloading"
+        ],
+        "solution": "lazy loading"
+      },
+      "M": {
+        "answers": [
+          "mediaquery",
+          "mediaqueries"
+        ],
+        "solution": "media query"
+      },
+      "N": {
+        "answers": [
+          "nextjs",
+          "next"
+        ],
+        "solution": "Next.js"
+      },
+      "O": {
+        "answers": [
+          "overflow"
+        ],
+        "solution": "overflow"
+      },
+      "P": {
+        "answers": [
+          "props",
+          "prop"
+        ],
+        "solution": "props"
+      },
+      "Q": {
+        "answers": [
+          "queryselector"
+        ],
+        "solution": "querySelector"
+      },
+      "R": {
+        "answers": [
+          "rem"
+        ],
+        "solution": "rem"
+      },
+      "S": {
+        "answers": [
+          "semantic"
+        ],
+        "solution": "semàntic"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "usestate"
+        ],
+        "solution": "useState"
+      },
+      "V": {
+        "answers": [
+          "viewport"
+        ],
+        "solution": "viewport"
+      },
+      "W": {
+        "answers": [
+          "wcag"
+        ],
+        "solution": "WCAG"
+      },
+      "X": {
+        "answers": [
+          "boxshadow"
+        ],
+        "solution": "box-shadow"
+      },
+      "Y": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "Z": {
+        "answers": [
+          "zindex"
+        ],
+        "solution": "z-index"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "aria"
+        ],
+        "solution": "ARIA"
+      },
+      "B": {
+        "answers": [
+          "breakpoint"
+        ],
+        "solution": "breakpoint"
+      },
+      "C": {
+        "answers": [
+          "cls"
+        ],
+        "solution": "CLS"
+      },
+      "D": {
+        "answers": [
+          "debounce"
+        ],
+        "solution": "debounce"
+      },
+      "E": {
+        "answers": [
+          "eslint"
+        ],
+        "solution": "ESLint"
+      },
+      "F": {
+        "answers": [
+          "fetch"
+        ],
+        "solution": "fetch"
+      },
+      "G": {
+        "answers": [
+          "gap"
+        ],
+        "solution": "gap"
+      },
+      "H": {
+        "answers": [
+          "hook",
+          "hooks"
+        ],
+        "solution": "hook"
+      },
+      "I": {
+        "answers": [
+          "iframe"
+        ],
+        "solution": "iframe"
+      },
+      "J": {
+        "answers": [
+          "jsx"
+        ],
+        "solution": "JSX"
+      },
+      "K": {
+        "answers": [
+          "keyframes"
+        ],
+        "solution": "@keyframes"
+      },
+      "L": {
+        "answers": [
+          "lazyloading"
+        ],
+        "solution": "lazy loading"
+      },
+      "M": {
+        "answers": [
+          "mediaquery",
+          "mediaqueries"
+        ],
+        "solution": "media query"
+      },
+      "N": {
+        "answers": [
+          "nextjs",
+          "next"
+        ],
+        "solution": "Next.js"
+      },
+      "O": {
+        "answers": [
+          "overflow"
+        ],
+        "solution": "overflow"
+      },
+      "P": {
+        "answers": [
+          "props",
+          "prop"
+        ],
+        "solution": "props"
+      },
+      "Q": {
+        "answers": [
+          "queryselector"
+        ],
+        "solution": "querySelector"
+      },
+      "R": {
+        "answers": [
+          "rem"
+        ],
+        "solution": "rem"
+      },
+      "S": {
+        "answers": [
+          "semantic"
+        ],
+        "solution": "semantic"
+      },
+      "T": {
+        "answers": [
+          "typescript",
+          "ts"
+        ],
+        "solution": "TypeScript"
+      },
+      "U": {
+        "answers": [
+          "usestate"
+        ],
+        "solution": "useState"
+      },
+      "V": {
+        "answers": [
+          "viewport"
+        ],
+        "solution": "viewport"
+      },
+      "W": {
+        "answers": [
+          "wcag"
+        ],
+        "solution": "WCAG"
+      },
+      "X": {
+        "answers": [
+          "boxshadow"
+        ],
+        "solution": "box-shadow"
+      },
+      "Y": {
+        "answers": [
+          "async"
+        ],
+        "solution": "async"
+      },
+      "Z": {
+        "answers": [
+          "zindex"
+        ],
+        "solution": "z-index"
+      }
+    }
+  },
+  "backend-basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "basededatos",
+          "bbdd"
+        ],
+        "solution": "base de datos"
+      },
+      "C": {
+        "answers": [
+          "cliente"
+        ],
+        "solution": "cliente"
+      },
+      "D": {
+        "answers": [
+          "delete"
+        ],
+        "solution": "DELETE"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "framework"
+        ],
+        "solution": "framework"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "id"
+        ],
+        "solution": "ID"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kotlin"
+        ],
+        "solution": "Kotlin"
+      },
+      "L": {
+        "answers": [
+          "login"
+        ],
+        "solution": "login"
+      },
+      "M": {
+        "answers": [
+          "mysql"
+        ],
+        "solution": "MySQL"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "Ñ": {
+        "answers": [
+          "arana"
+        ],
+        "solution": "araña"
+      },
+      "O": {
+        "answers": [
+          "ordenar"
+        ],
+        "solution": "ordenar"
+      },
+      "P": {
+        "answers": [
+          "post"
+        ],
+        "solution": "POST"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "servidor"
+        ],
+        "solution": "servidor"
+      },
+      "T": {
+        "answers": [
+          "tabla"
+        ],
+        "solution": "tabla"
+      },
+      "U": {
+        "answers": [
+          "update"
+        ],
+        "solution": "UPDATE"
+      },
+      "V": {
+        "answers": [
+          "validacion"
+        ],
+        "solution": "validación"
+      },
+      "W": {
+        "answers": [
+          "where"
+        ],
+        "solution": "WHERE"
+      },
+      "X": {
+        "answers": [
+          "excepcion"
+        ],
+        "solution": "excepción"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "autorizacion"
+        ],
+        "solution": "autorización"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "basededades",
+          "bbdd"
+        ],
+        "solution": "base de dades"
+      },
+      "C": {
+        "answers": [
+          "client"
+        ],
+        "solution": "client"
+      },
+      "D": {
+        "answers": [
+          "delete"
+        ],
+        "solution": "DELETE"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "framework"
+        ],
+        "solution": "framework"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "id"
+        ],
+        "solution": "ID"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kotlin"
+        ],
+        "solution": "Kotlin"
+      },
+      "L": {
+        "answers": [
+          "login"
+        ],
+        "solution": "login"
+      },
+      "M": {
+        "answers": [
+          "mysql"
+        ],
+        "solution": "MySQL"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "O": {
+        "answers": [
+          "ordenar"
+        ],
+        "solution": "ordenar"
+      },
+      "P": {
+        "answers": [
+          "post"
+        ],
+        "solution": "POST"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "servidor"
+        ],
+        "solution": "servidor"
+      },
+      "T": {
+        "answers": [
+          "taula"
+        ],
+        "solution": "taula"
+      },
+      "U": {
+        "answers": [
+          "update"
+        ],
+        "solution": "UPDATE"
+      },
+      "V": {
+        "answers": [
+          "validacio"
+        ],
+        "solution": "validació"
+      },
+      "W": {
+        "answers": [
+          "where"
+        ],
+        "solution": "WHERE"
+      },
+      "X": {
+        "answers": [
+          "excepcio"
+        ],
+        "solution": "excepció"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "autoritzacio"
+        ],
+        "solution": "autorització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "api"
+        ],
+        "solution": "API"
+      },
+      "B": {
+        "answers": [
+          "backend"
+        ],
+        "solution": "backend"
+      },
+      "C": {
+        "answers": [
+          "client"
+        ],
+        "solution": "client"
+      },
+      "D": {
+        "answers": [
+          "delete"
+        ],
+        "solution": "DELETE"
+      },
+      "E": {
+        "answers": [
+          "endpoint"
+        ],
+        "solution": "endpoint"
+      },
+      "F": {
+        "answers": [
+          "framework"
+        ],
+        "solution": "framework"
+      },
+      "G": {
+        "answers": [
+          "get"
+        ],
+        "solution": "GET"
+      },
+      "H": {
+        "answers": [
+          "http"
+        ],
+        "solution": "HTTP"
+      },
+      "I": {
+        "answers": [
+          "id"
+        ],
+        "solution": "ID"
+      },
+      "J": {
+        "answers": [
+          "json"
+        ],
+        "solution": "JSON"
+      },
+      "K": {
+        "answers": [
+          "kotlin"
+        ],
+        "solution": "Kotlin"
+      },
+      "L": {
+        "answers": [
+          "login"
+        ],
+        "solution": "login"
+      },
+      "M": {
+        "answers": [
+          "mysql"
+        ],
+        "solution": "MySQL"
+      },
+      "N": {
+        "answers": [
+          "node",
+          "nodejs"
+        ],
+        "solution": "Node.js"
+      },
+      "O": {
+        "answers": [
+          "order"
+        ],
+        "solution": "ORDER"
+      },
+      "P": {
+        "answers": [
+          "post"
+        ],
+        "solution": "POST"
+      },
+      "Q": {
+        "answers": [
+          "query"
+        ],
+        "solution": "query"
+      },
+      "R": {
+        "answers": [
+          "rest"
+        ],
+        "solution": "REST"
+      },
+      "S": {
+        "answers": [
+          "server"
+        ],
+        "solution": "server"
+      },
+      "T": {
+        "answers": [
+          "table"
+        ],
+        "solution": "table"
+      },
+      "U": {
+        "answers": [
+          "update"
+        ],
+        "solution": "UPDATE"
+      },
+      "V": {
+        "answers": [
+          "validation"
+        ],
+        "solution": "validation"
+      },
+      "W": {
+        "answers": [
+          "where"
+        ],
+        "solution": "WHERE"
+      },
+      "X": {
+        "answers": [
+          "exception"
+        ],
+        "solution": "exception"
+      },
+      "Y": {
+        "answers": [
+          "deploy"
+        ],
+        "solution": "deploy"
+      },
+      "Z": {
+        "answers": [
+          "authorization",
+          "authorisation"
+        ],
+        "solution": "authorization"
+      }
+    }
+  },
+  "backend-junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "arquitectura"
+        ],
+        "solution": "arquitectura"
+      },
+      "B": {
+        "answers": [
+          "bearer"
+        ],
+        "solution": "bearer"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "entorno"
+        ],
+        "solution": "entorno"
+      },
+      "F": {
+        "answers": [
+          "flyway"
+        ],
+        "solution": "Flyway"
+      },
+      "G": {
+        "answers": [
+          "gradle"
+        ],
+        "solution": "Gradle"
+      },
+      "H": {
+        "answers": [
+          "header",
+          "headers"
+        ],
+        "solution": "header"
+      },
+      "I": {
+        "answers": [
+          "insert"
+        ],
+        "solution": "INSERT"
+      },
+      "J": {
+        "answers": [
+          "java"
+        ],
+        "solution": "Java"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "latencia"
+        ],
+        "solution": "latencia"
+      },
+      "M": {
+        "answers": [
+          "migracion"
+        ],
+        "solution": "migración"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "Ñ": {
+        "answers": [
+          "dueno"
+        ],
+        "solution": "dueño"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "put"
+        ],
+        "solution": "PUT"
+      },
+      "Q": {
+        "answers": [
+          "querystring"
+        ],
+        "solution": "query string"
+      },
+      "R": {
+        "answers": [
+          "repositorio"
+        ],
+        "solution": "repositorio"
+      },
+      "S": {
+        "answers": [
+          "select"
+        ],
+        "solution": "SELECT"
+      },
+      "T": {
+        "answers": [
+          "token"
+        ],
+        "solution": "token"
+      },
+      "U": {
+        "answers": [
+          "unique"
+        ],
+        "solution": "UNIQUE"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "xml"
+        ],
+        "solution": "XML"
+      },
+      "Y": {
+        "answers": [
+          "body"
+        ],
+        "solution": "body"
+      },
+      "Z": {
+        "answers": [
+          "normalizacion"
+        ],
+        "solution": "normalización"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "arquitectura"
+        ],
+        "solution": "arquitectura"
+      },
+      "B": {
+        "answers": [
+          "bearer"
+        ],
+        "solution": "bearer"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "entorn"
+        ],
+        "solution": "entorn"
+      },
+      "F": {
+        "answers": [
+          "flyway"
+        ],
+        "solution": "Flyway"
+      },
+      "G": {
+        "answers": [
+          "gradle"
+        ],
+        "solution": "Gradle"
+      },
+      "H": {
+        "answers": [
+          "header",
+          "headers"
+        ],
+        "solution": "header"
+      },
+      "I": {
+        "answers": [
+          "insert"
+        ],
+        "solution": "INSERT"
+      },
+      "J": {
+        "answers": [
+          "java"
+        ],
+        "solution": "Java"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "latencia"
+        ],
+        "solution": "latència"
+      },
+      "M": {
+        "answers": [
+          "migracio"
+        ],
+        "solution": "migració"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "put"
+        ],
+        "solution": "PUT"
+      },
+      "Q": {
+        "answers": [
+          "querystring"
+        ],
+        "solution": "query string"
+      },
+      "R": {
+        "answers": [
+          "repositori"
+        ],
+        "solution": "repositori"
+      },
+      "S": {
+        "answers": [
+          "select"
+        ],
+        "solution": "SELECT"
+      },
+      "T": {
+        "answers": [
+          "token"
+        ],
+        "solution": "token"
+      },
+      "U": {
+        "answers": [
+          "unique"
+        ],
+        "solution": "UNIQUE"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "xml"
+        ],
+        "solution": "XML"
+      },
+      "Y": {
+        "answers": [
+          "body"
+        ],
+        "solution": "body"
+      },
+      "Z": {
+        "answers": [
+          "normalitzacio"
+        ],
+        "solution": "normalització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "architecture"
+        ],
+        "solution": "architecture"
+      },
+      "B": {
+        "answers": [
+          "bearer"
+        ],
+        "solution": "bearer"
+      },
+      "C": {
+        "answers": [
+          "cors"
+        ],
+        "solution": "CORS"
+      },
+      "D": {
+        "answers": [
+          "docker"
+        ],
+        "solution": "Docker"
+      },
+      "E": {
+        "answers": [
+          "environment"
+        ],
+        "solution": "environment"
+      },
+      "F": {
+        "answers": [
+          "flyway"
+        ],
+        "solution": "Flyway"
+      },
+      "G": {
+        "answers": [
+          "gradle"
+        ],
+        "solution": "Gradle"
+      },
+      "H": {
+        "answers": [
+          "header",
+          "headers"
+        ],
+        "solution": "header"
+      },
+      "I": {
+        "answers": [
+          "insert"
+        ],
+        "solution": "INSERT"
+      },
+      "J": {
+        "answers": [
+          "java"
+        ],
+        "solution": "Java"
+      },
+      "K": {
+        "answers": [
+          "kubernetes",
+          "k8s"
+        ],
+        "solution": "Kubernetes"
+      },
+      "L": {
+        "answers": [
+          "latency"
+        ],
+        "solution": "latency"
+      },
+      "M": {
+        "answers": [
+          "migration"
+        ],
+        "solution": "migration"
+      },
+      "N": {
+        "answers": [
+          "nosql"
+        ],
+        "solution": "NoSQL"
+      },
+      "O": {
+        "answers": [
+          "oauth",
+          "oauth2"
+        ],
+        "solution": "OAuth"
+      },
+      "P": {
+        "answers": [
+          "put"
+        ],
+        "solution": "PUT"
+      },
+      "Q": {
+        "answers": [
+          "querystring"
+        ],
+        "solution": "query string"
+      },
+      "R": {
+        "answers": [
+          "repository"
+        ],
+        "solution": "repository"
+      },
+      "S": {
+        "answers": [
+          "select"
+        ],
+        "solution": "SELECT"
+      },
+      "T": {
+        "answers": [
+          "token"
+        ],
+        "solution": "token"
+      },
+      "U": {
+        "answers": [
+          "unique"
+        ],
+        "solution": "UNIQUE"
+      },
+      "V": {
+        "answers": [
+          "vps"
+        ],
+        "solution": "VPS"
+      },
+      "W": {
+        "answers": [
+          "websocket",
+          "websockets"
+        ],
+        "solution": "WebSocket"
+      },
+      "X": {
+        "answers": [
+          "xml"
+        ],
+        "solution": "XML"
+      },
+      "Y": {
+        "answers": [
+          "body"
+        ],
+        "solution": "body"
+      },
+      "Z": {
+        "answers": [
+          "normalization",
+          "normalisation"
+        ],
+        "solution": "normalization"
+      }
+    }
+  },
+  "backend-pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "bcrypt"
+        ],
+        "solution": "bcrypt"
+      },
+      "C": {
+        "answers": [
+          "cache"
+        ],
+        "solution": "caché"
+      },
+      "D": {
+        "answers": [
+          "deadlock"
+        ],
+        "solution": "deadlock"
+      },
+      "E": {
+        "answers": [
+          "express"
+        ],
+        "solution": "Express"
+      },
+      "F": {
+        "answers": [
+          "foranea"
+        ],
+        "solution": "foránea"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hibernate"
+        ],
+        "solution": "Hibernate"
+      },
+      "I": {
+        "answers": [
+          "indice"
+        ],
+        "solution": "índice"
+      },
+      "J": {
+        "answers": [
+          "jpa"
+        ],
+        "solution": "JPA"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "middleware"
+        ],
+        "solution": "middleware"
+      },
+      "N": {
+        "answers": [
+          "nginx"
+        ],
+        "solution": "NGINX"
+      },
+      "Ñ": {
+        "answers": [
+          "desempeno"
+        ],
+        "solution": "desempeño"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "paginacion"
+        ],
+        "solution": "paginación"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "spring",
+          "springboot"
+        ],
+        "solution": "Spring"
+      },
+      "T": {
+        "answers": [
+          "transaccion"
+        ],
+        "solution": "transacción"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "versionar"
+        ],
+        "solution": "versionar"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "proxy"
+        ],
+        "solution": "proxy"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "serializacion"
+        ],
+        "solution": "serialización"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "bcrypt"
+        ],
+        "solution": "bcrypt"
+      },
+      "C": {
+        "answers": [
+          "cache"
+        ],
+        "solution": "cache"
+      },
+      "D": {
+        "answers": [
+          "deadlock"
+        ],
+        "solution": "deadlock"
+      },
+      "E": {
+        "answers": [
+          "express"
+        ],
+        "solution": "Express"
+      },
+      "F": {
+        "answers": [
+          "forana"
+        ],
+        "solution": "forana"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hibernate"
+        ],
+        "solution": "Hibernate"
+      },
+      "I": {
+        "answers": [
+          "index"
+        ],
+        "solution": "índex"
+      },
+      "J": {
+        "answers": [
+          "jpa"
+        ],
+        "solution": "JPA"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "middleware"
+        ],
+        "solution": "middleware"
+      },
+      "N": {
+        "answers": [
+          "nginx"
+        ],
+        "solution": "NGINX"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "paginacio"
+        ],
+        "solution": "paginació"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "spring",
+          "springboot"
+        ],
+        "solution": "Spring"
+      },
+      "T": {
+        "answers": [
+          "transaccio"
+        ],
+        "solution": "transacció"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "versionar"
+        ],
+        "solution": "versionar"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "proxy"
+        ],
+        "solution": "proxy"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "serialitzacio"
+        ],
+        "solution": "serialització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "acid"
+        ],
+        "solution": "ACID"
+      },
+      "B": {
+        "answers": [
+          "bcrypt"
+        ],
+        "solution": "bcrypt"
+      },
+      "C": {
+        "answers": [
+          "cache"
+        ],
+        "solution": "cache"
+      },
+      "D": {
+        "answers": [
+          "deadlock"
+        ],
+        "solution": "deadlock"
+      },
+      "E": {
+        "answers": [
+          "express"
+        ],
+        "solution": "Express"
+      },
+      "F": {
+        "answers": [
+          "foreignkey"
+        ],
+        "solution": "foreign key"
+      },
+      "G": {
+        "answers": [
+          "graphql"
+        ],
+        "solution": "GraphQL"
+      },
+      "H": {
+        "answers": [
+          "hibernate"
+        ],
+        "solution": "Hibernate"
+      },
+      "I": {
+        "answers": [
+          "index"
+        ],
+        "solution": "index"
+      },
+      "J": {
+        "answers": [
+          "jpa"
+        ],
+        "solution": "JPA"
+      },
+      "K": {
+        "answers": [
+          "kafka"
+        ],
+        "solution": "Kafka"
+      },
+      "L": {
+        "answers": [
+          "loadbalancer"
+        ],
+        "solution": "load balancer"
+      },
+      "M": {
+        "answers": [
+          "middleware"
+        ],
+        "solution": "middleware"
+      },
+      "N": {
+        "answers": [
+          "nginx"
+        ],
+        "solution": "NGINX"
+      },
+      "O": {
+        "answers": [
+          "orm"
+        ],
+        "solution": "ORM"
+      },
+      "P": {
+        "answers": [
+          "pagination"
+        ],
+        "solution": "pagination"
+      },
+      "Q": {
+        "answers": [
+          "queue"
+        ],
+        "solution": "queue"
+      },
+      "R": {
+        "answers": [
+          "redis"
+        ],
+        "solution": "Redis"
+      },
+      "S": {
+        "answers": [
+          "spring",
+          "springboot"
+        ],
+        "solution": "Spring"
+      },
+      "T": {
+        "answers": [
+          "transaction"
+        ],
+        "solution": "transaction"
+      },
+      "U": {
+        "answers": [
+          "uuid"
+        ],
+        "solution": "UUID"
+      },
+      "V": {
+        "answers": [
+          "versioning"
+        ],
+        "solution": "versioning"
+      },
+      "W": {
+        "answers": [
+          "webhook"
+        ],
+        "solution": "webhook"
+      },
+      "X": {
+        "answers": [
+          "proxy"
+        ],
+        "solution": "proxy"
+      },
+      "Y": {
+        "answers": [
+          "yaml",
+          "yml"
+        ],
+        "solution": "YAML"
+      },
+      "Z": {
+        "answers": [
+          "serialization",
+          "serialisation"
+        ],
+        "solution": "serialization"
+      }
+    }
+  }
+}

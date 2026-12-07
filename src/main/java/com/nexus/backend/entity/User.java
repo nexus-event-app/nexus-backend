@@ -74,6 +74,9 @@ public class User extends TimestampedEntity {
     @Column(name = "avatar_url", length = 200)
     private String avatarUrl;
 
+    @Column(name = "show_achievements", nullable = false)
+    private boolean showAchievements;
+
     @Column(name = "deleted_at")
     private LocalDateTime deletedAt;
 
