@@ -66,6 +66,9 @@ class SitemapServiceTest {
         assertThat(block(SITE + "/en/guides/tu-primer-meetup-tech")).contains(
                 "hreflang=\"ca\" href=\"" + SITE + "/ca/guies/tu-primer-meetup-tech\"",
                 "hreflang=\"es\" href=\"" + SITE + "/guias/tu-primer-meetup-tech\"");
+        assertThat(block(SITE + "/alfabyte")).contains(
+                "hreflang=\"en\" href=\"" + SITE + "/en/alfabyte\"",
+                "hreflang=\"ca\" href=\"" + SITE + "/ca/alfabyte\"");
         assertThat(xml).doesNotContain("/en/empleo", "/ca/foro<", "/en/noticias");
     }
 

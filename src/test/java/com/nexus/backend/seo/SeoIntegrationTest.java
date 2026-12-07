@@ -27,7 +27,8 @@ class SeoIntegrationTest {
                 .andExpect(status().isOk())
                 .andExpect(header().string("Content-Type", containsString("text/markdown")))
                 .andExpect(content().string(containsString("# Primer Commit")))
-                .andExpect(content().string(containsString("/guias/sindrome-del-impostor")));
+                .andExpect(content().string(containsString("/guias/sindrome-del-impostor")))
+                .andExpect(content().string(containsString("/alfabyte")));
     }
 
     @Test
