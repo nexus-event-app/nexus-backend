@@ -66,6 +66,19 @@ class GuideIntegrationTest {
     }
 
     @Test
+    void thePortfolioGuideIsAJobGuideAndLinksToTheJobsAndTheOtherGuides() throws Exception {
+        mvc.perform(get("/api/guides/portfolio-que-consigue-entrevistas"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.category").value("EMPLEO"))
+                .andExpect(jsonPath("$.content").value(containsString("(/empleo)")))
+                .andExpect(jsonPath("$.content").value(containsString("(/guias/como-preparar-tu-primera-entrevista-tecnica)")))
+                .andExpect(jsonPath("$.content").value(containsString("(/guias/ciberseguridad-basica-para-principiantes)")));
+        mvc.perform(get("/api/guides/portfolio-que-consigue-entrevistas").header("Accept-Language", "ca"))
+                .andExpect(jsonPath("$.languages", contains("es", "ca", "en")))
+                .andExpect(jsonPath("$.keywords", hasItem("Primera feina")));
+    }
+
+    @Test
     void eachPersonReadsTheGuidesInTheirLanguage() throws Exception {
         mvc.perform(get("/api/guides/que-hacer-despues-de-un-bootcamp").header("Accept-Language", "ca"))
                 .andExpect(status().isOk())
@@ -165,7 +178,7 @@ class GuideIntegrationTest {
         for (String slug : new String[]{"que-hacer-despues-de-un-bootcamp", "como-preparar-tu-primera-entrevista-tecnica",
                 "git-y-github-para-principiantes", "tu-primer-meetup-tech", "sindrome-del-impostor", "docker-para-principiantes", "programar-con-ia",
                 "advent-of-code-para-principiantes", "typescript-para-principiantes", "que-es-una-api",
-                "ciberseguridad-basica-para-principiantes"}) {
+                "ciberseguridad-basica-para-principiantes", "portfolio-que-consigue-entrevistas"}) {
             mvc.perform(get("/api/guides/" + slug))
                     .andExpect(jsonPath("$.content").value(containsString("## Preguntas frecuentes\n\n### ¿")));
             mvc.perform(get("/api/guides/" + slug).header("Accept-Language", "ca"))
