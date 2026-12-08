@@ -19,7 +19,7 @@ class GameAnswerKeyTest {
 
     @Test
     void cadaNivelTieneUnaRespuestaPorLetraYLaÑSoloEnCastellano() {
-        assertThat(key.levelIds()).hasSize(12);
+        assertThat(key.levelIds()).hasSize(18);
         for (String level : key.levelIds()) {
             assertThat(key.answersFor(level, "es").orElseThrow()).hasSize(27).containsKey("Ñ");
             assertThat(key.answersFor(level, "ca").orElseThrow()).hasSize(26).doesNotContainKey("Ñ");

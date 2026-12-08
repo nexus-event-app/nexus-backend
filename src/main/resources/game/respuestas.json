@@ -5909,5 +5909,2979 @@
         "solution": "serialization"
       }
     }
+  },
+  "ai-basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "algoritmo"
+        ],
+        "solution": "algoritmo"
+      },
+      "B": {
+        "answers": [
+          "bot"
+        ],
+        "solution": "bot"
+      },
+      "C": {
+        "answers": [
+          "chatbot"
+        ],
+        "solution": "chatbot"
+      },
+      "D": {
+        "answers": [
+          "deepfake"
+        ],
+        "solution": "deepfake"
+      },
+      "E": {
+        "answers": [
+          "entrenamiento",
+          "entrenar"
+        ],
+        "solution": "entrenamiento"
+      },
+      "F": {
+        "answers": [
+          "filtro"
+        ],
+        "solution": "filtro"
+      },
+      "G": {
+        "answers": [
+          "generativa"
+        ],
+        "solution": "generativa"
+      },
+      "H": {
+        "answers": [
+          "humano",
+          "humana"
+        ],
+        "solution": "humano"
+      },
+      "I": {
+        "answers": [
+          "inteligencia"
+        ],
+        "solution": "inteligencia"
+      },
+      "J": {
+        "answers": [
+          "ajedrez"
+        ],
+        "solution": "ajedrez"
+      },
+      "K": {
+        "answers": [
+          "kasparov"
+        ],
+        "solution": "Kasparov"
+      },
+      "L": {
+        "answers": [
+          "lenguaje"
+        ],
+        "solution": "lenguaje"
+      },
+      "M": {
+        "answers": [
+          "modelo"
+        ],
+        "solution": "modelo"
+      },
+      "N": {
+        "answers": [
+          "neuronal"
+        ],
+        "solution": "neuronal"
+      },
+      "Ñ": {
+        "answers": [
+          "ensenar"
+        ],
+        "solution": "enseñar"
+      },
+      "O": {
+        "answers": [
+          "openai"
+        ],
+        "solution": "OpenAI"
+      },
+      "P": {
+        "answers": [
+          "prompt"
+        ],
+        "solution": "prompt"
+      },
+      "Q": {
+        "answers": [
+          "maquina"
+        ],
+        "solution": "máquina"
+      },
+      "R": {
+        "answers": [
+          "robot"
+        ],
+        "solution": "robot"
+      },
+      "S": {
+        "answers": [
+          "sesgo"
+        ],
+        "solution": "sesgo"
+      },
+      "T": {
+        "answers": [
+          "turing"
+        ],
+        "solution": "Turing"
+      },
+      "U": {
+        "answers": [
+          "automatizar"
+        ],
+        "solution": "automatizar"
+      },
+      "V": {
+        "answers": [
+          "vision"
+        ],
+        "solution": "visión"
+      },
+      "W": {
+        "answers": [
+          "watson"
+        ],
+        "solution": "Watson"
+      },
+      "X": {
+        "answers": [
+          "texto"
+        ],
+        "solution": "texto"
+      },
+      "Y": {
+        "answers": [
+          "youtube"
+        ],
+        "solution": "YouTube"
+      },
+      "Z": {
+        "answers": [
+          "voz"
+        ],
+        "solution": "voz"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "algorisme"
+        ],
+        "solution": "algorisme"
+      },
+      "B": {
+        "answers": [
+          "bot"
+        ],
+        "solution": "bot"
+      },
+      "C": {
+        "answers": [
+          "chatbot",
+          "xatbot"
+        ],
+        "solution": "chatbot"
+      },
+      "D": {
+        "answers": [
+          "deepfake"
+        ],
+        "solution": "deepfake"
+      },
+      "E": {
+        "answers": [
+          "entrenament",
+          "entrenar"
+        ],
+        "solution": "entrenament"
+      },
+      "F": {
+        "answers": [
+          "filtre"
+        ],
+        "solution": "filtre"
+      },
+      "G": {
+        "answers": [
+          "generativa"
+        ],
+        "solution": "generativa"
+      },
+      "H": {
+        "answers": [
+          "huma"
+        ],
+        "solution": "humà"
+      },
+      "I": {
+        "answers": [
+          "intelligencia",
+          "inteligencia"
+        ],
+        "solution": "intel·ligència"
+      },
+      "J": {
+        "answers": [
+          "joc",
+          "jocs"
+        ],
+        "solution": "joc"
+      },
+      "K": {
+        "answers": [
+          "kasparov"
+        ],
+        "solution": "Kasparov"
+      },
+      "L": {
+        "answers": [
+          "llenguatge"
+        ],
+        "solution": "llenguatge"
+      },
+      "M": {
+        "answers": [
+          "model"
+        ],
+        "solution": "model"
+      },
+      "N": {
+        "answers": [
+          "neuronal"
+        ],
+        "solution": "neuronal"
+      },
+      "O": {
+        "answers": [
+          "openai"
+        ],
+        "solution": "OpenAI"
+      },
+      "P": {
+        "answers": [
+          "prompt"
+        ],
+        "solution": "prompt"
+      },
+      "Q": {
+        "answers": [
+          "maquina"
+        ],
+        "solution": "màquina"
+      },
+      "R": {
+        "answers": [
+          "robot"
+        ],
+        "solution": "robot"
+      },
+      "S": {
+        "answers": [
+          "siri"
+        ],
+        "solution": "Siri"
+      },
+      "T": {
+        "answers": [
+          "turing"
+        ],
+        "solution": "Turing"
+      },
+      "U": {
+        "answers": [
+          "musica"
+        ],
+        "solution": "música"
+      },
+      "V": {
+        "answers": [
+          "visio"
+        ],
+        "solution": "visió"
+      },
+      "W": {
+        "answers": [
+          "watson"
+        ],
+        "solution": "Watson"
+      },
+      "X": {
+        "answers": [
+          "text"
+        ],
+        "solution": "text"
+      },
+      "Y": {
+        "answers": [
+          "youtube"
+        ],
+        "solution": "YouTube"
+      },
+      "Z": {
+        "answers": [
+          "automatitzar"
+        ],
+        "solution": "automatitzar"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "algorithm"
+        ],
+        "solution": "algorithm"
+      },
+      "B": {
+        "answers": [
+          "bot"
+        ],
+        "solution": "bot"
+      },
+      "C": {
+        "answers": [
+          "chatbot"
+        ],
+        "solution": "chatbot"
+      },
+      "D": {
+        "answers": [
+          "deepfake"
+        ],
+        "solution": "deepfake"
+      },
+      "E": {
+        "answers": [
+          "ethics"
+        ],
+        "solution": "ethics"
+      },
+      "F": {
+        "answers": [
+          "filter"
+        ],
+        "solution": "filter"
+      },
+      "G": {
+        "answers": [
+          "generative"
+        ],
+        "solution": "generative"
+      },
+      "H": {
+        "answers": [
+          "hallucination"
+        ],
+        "solution": "hallucination"
+      },
+      "I": {
+        "answers": [
+          "intelligence"
+        ],
+        "solution": "intelligence"
+      },
+      "J": {
+        "answers": [
+          "jeopardy"
+        ],
+        "solution": "Jeopardy"
+      },
+      "K": {
+        "answers": [
+          "kasparov"
+        ],
+        "solution": "Kasparov"
+      },
+      "L": {
+        "answers": [
+          "language"
+        ],
+        "solution": "language"
+      },
+      "M": {
+        "answers": [
+          "model"
+        ],
+        "solution": "model"
+      },
+      "N": {
+        "answers": [
+          "neural"
+        ],
+        "solution": "neural"
+      },
+      "O": {
+        "answers": [
+          "openai"
+        ],
+        "solution": "OpenAI"
+      },
+      "P": {
+        "answers": [
+          "prompt"
+        ],
+        "solution": "prompt"
+      },
+      "Q": {
+        "answers": [
+          "question"
+        ],
+        "solution": "question"
+      },
+      "R": {
+        "answers": [
+          "robot"
+        ],
+        "solution": "robot"
+      },
+      "S": {
+        "answers": [
+          "siri"
+        ],
+        "solution": "Siri"
+      },
+      "T": {
+        "answers": [
+          "turing"
+        ],
+        "solution": "Turing"
+      },
+      "U": {
+        "answers": [
+          "automate"
+        ],
+        "solution": "automate"
+      },
+      "V": {
+        "answers": [
+          "vision"
+        ],
+        "solution": "vision"
+      },
+      "W": {
+        "answers": [
+          "watson"
+        ],
+        "solution": "Watson"
+      },
+      "X": {
+        "answers": [
+          "text"
+        ],
+        "solution": "text"
+      },
+      "Y": {
+        "answers": [
+          "youtube"
+        ],
+        "solution": "YouTube"
+      },
+      "Z": {
+        "answers": [
+          "amazon"
+        ],
+        "solution": "Amazon"
+      }
+    }
+  },
+  "ai-junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "aprendizaje"
+        ],
+        "solution": "aprendizaje"
+      },
+      "B": {
+        "answers": [
+          "benchmark"
+        ],
+        "solution": "benchmark"
+      },
+      "C": {
+        "answers": [
+          "clasificacion"
+        ],
+        "solution": "clasificación"
+      },
+      "D": {
+        "answers": [
+          "difusion"
+        ],
+        "solution": "difusión"
+      },
+      "E": {
+        "answers": [
+          "etiqueta",
+          "etiquetas"
+        ],
+        "solution": "etiqueta"
+      },
+      "F": {
+        "answers": [
+          "inferencia"
+        ],
+        "solution": "inferencia"
+      },
+      "G": {
+        "answers": [
+          "gpt"
+        ],
+        "solution": "GPT"
+      },
+      "H": {
+        "answers": [
+          "chatgpt"
+        ],
+        "solution": "ChatGPT"
+      },
+      "I": {
+        "answers": [
+          "imagen",
+          "imagenes"
+        ],
+        "solution": "imagen"
+      },
+      "J": {
+        "answers": [
+          "ajuste"
+        ],
+        "solution": "ajuste"
+      },
+      "K": {
+        "answers": [
+          "keras"
+        ],
+        "solution": "Keras"
+      },
+      "L": {
+        "answers": [
+          "llm"
+        ],
+        "solution": "LLM"
+      },
+      "M": {
+        "answers": [
+          "midjourney"
+        ],
+        "solution": "Midjourney"
+      },
+      "N": {
+        "answers": [
+          "neurona"
+        ],
+        "solution": "neurona"
+      },
+      "Ñ": {
+        "answers": [
+          "pequeno"
+        ],
+        "solution": "pequeño"
+      },
+      "O": {
+        "answers": [
+          "overfitting",
+          "sobreajuste"
+        ],
+        "solution": "overfitting"
+      },
+      "P": {
+        "answers": [
+          "parametro",
+          "parametros"
+        ],
+        "solution": "parámetro"
+      },
+      "Q": {
+        "answers": [
+          "equidad"
+        ],
+        "solution": "equidad"
+      },
+      "R": {
+        "answers": [
+          "red"
+        ],
+        "solution": "red"
+      },
+      "S": {
+        "answers": [
+          "supervisado"
+        ],
+        "solution": "supervisado"
+      },
+      "T": {
+        "answers": [
+          "transformer",
+          "transformers"
+        ],
+        "solution": "transformer"
+      },
+      "U": {
+        "answers": [
+          "umbral"
+        ],
+        "solution": "umbral"
+      },
+      "V": {
+        "answers": [
+          "vector"
+        ],
+        "solution": "vector"
+      },
+      "W": {
+        "answers": [
+          "whisper"
+        ],
+        "solution": "Whisper"
+      },
+      "X": {
+        "answers": [
+          "contexto"
+        ],
+        "solution": "contexto"
+      },
+      "Y": {
+        "answers": [
+          "yolo"
+        ],
+        "solution": "YOLO"
+      },
+      "Z": {
+        "answers": [
+          "refuerzo"
+        ],
+        "solution": "refuerzo"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "aprenentatge"
+        ],
+        "solution": "aprenentatge"
+      },
+      "B": {
+        "answers": [
+          "benchmark"
+        ],
+        "solution": "benchmark"
+      },
+      "C": {
+        "answers": [
+          "classificacio"
+        ],
+        "solution": "classificació"
+      },
+      "D": {
+        "answers": [
+          "difusio"
+        ],
+        "solution": "difusió"
+      },
+      "E": {
+        "answers": [
+          "etiqueta",
+          "etiquetes"
+        ],
+        "solution": "etiqueta"
+      },
+      "F": {
+        "answers": [
+          "inferencia"
+        ],
+        "solution": "inferència"
+      },
+      "G": {
+        "answers": [
+          "gpt"
+        ],
+        "solution": "GPT"
+      },
+      "H": {
+        "answers": [
+          "chatgpt"
+        ],
+        "solution": "ChatGPT"
+      },
+      "I": {
+        "answers": [
+          "imatges",
+          "imatge"
+        ],
+        "solution": "imatges"
+      },
+      "J": {
+        "answers": [
+          "ajust"
+        ],
+        "solution": "ajust"
+      },
+      "K": {
+        "answers": [
+          "keras"
+        ],
+        "solution": "Keras"
+      },
+      "L": {
+        "answers": [
+          "llm"
+        ],
+        "solution": "LLM"
+      },
+      "M": {
+        "answers": [
+          "midjourney"
+        ],
+        "solution": "Midjourney"
+      },
+      "N": {
+        "answers": [
+          "neurona"
+        ],
+        "solution": "neurona"
+      },
+      "O": {
+        "answers": [
+          "overfitting",
+          "sobreajust"
+        ],
+        "solution": "overfitting"
+      },
+      "P": {
+        "answers": [
+          "parametre",
+          "parametres"
+        ],
+        "solution": "paràmetre"
+      },
+      "Q": {
+        "answers": [
+          "equitat"
+        ],
+        "solution": "equitat"
+      },
+      "R": {
+        "answers": [
+          "reforc"
+        ],
+        "solution": "reforç"
+      },
+      "S": {
+        "answers": [
+          "supervisat"
+        ],
+        "solution": "supervisat"
+      },
+      "T": {
+        "answers": [
+          "transformer",
+          "transformers"
+        ],
+        "solution": "transformer"
+      },
+      "U": {
+        "answers": [
+          "underfitting",
+          "subajust"
+        ],
+        "solution": "underfitting"
+      },
+      "V": {
+        "answers": [
+          "vector"
+        ],
+        "solution": "vector"
+      },
+      "W": {
+        "answers": [
+          "whisper"
+        ],
+        "solution": "Whisper"
+      },
+      "X": {
+        "answers": [
+          "xarxa"
+        ],
+        "solution": "xarxa"
+      },
+      "Y": {
+        "answers": [
+          "yolo"
+        ],
+        "solution": "YOLO"
+      },
+      "Z": {
+        "answers": [
+          "optimitzar"
+        ],
+        "solution": "optimitzar"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "accuracy"
+        ],
+        "solution": "accuracy"
+      },
+      "B": {
+        "answers": [
+          "benchmark"
+        ],
+        "solution": "benchmark"
+      },
+      "C": {
+        "answers": [
+          "classification"
+        ],
+        "solution": "classification"
+      },
+      "D": {
+        "answers": [
+          "diffusion"
+        ],
+        "solution": "diffusion"
+      },
+      "E": {
+        "answers": [
+          "epoch"
+        ],
+        "solution": "epoch"
+      },
+      "F": {
+        "answers": [
+          "inference"
+        ],
+        "solution": "inference"
+      },
+      "G": {
+        "answers": [
+          "gpt"
+        ],
+        "solution": "GPT"
+      },
+      "H": {
+        "answers": [
+          "chatgpt"
+        ],
+        "solution": "ChatGPT"
+      },
+      "I": {
+        "answers": [
+          "image",
+          "images"
+        ],
+        "solution": "image"
+      },
+      "J": {
+        "answers": [
+          "judge"
+        ],
+        "solution": "judge"
+      },
+      "K": {
+        "answers": [
+          "keras"
+        ],
+        "solution": "Keras"
+      },
+      "L": {
+        "answers": [
+          "llm"
+        ],
+        "solution": "LLM"
+      },
+      "M": {
+        "answers": [
+          "midjourney"
+        ],
+        "solution": "Midjourney"
+      },
+      "N": {
+        "answers": [
+          "neuron"
+        ],
+        "solution": "neuron"
+      },
+      "O": {
+        "answers": [
+          "overfitting"
+        ],
+        "solution": "overfitting"
+      },
+      "P": {
+        "answers": [
+          "parameter",
+          "parameters"
+        ],
+        "solution": "parameter"
+      },
+      "Q": {
+        "answers": [
+          "quality"
+        ],
+        "solution": "quality"
+      },
+      "R": {
+        "answers": [
+          "reinforcement"
+        ],
+        "solution": "reinforcement"
+      },
+      "S": {
+        "answers": [
+          "supervised"
+        ],
+        "solution": "supervised"
+      },
+      "T": {
+        "answers": [
+          "transformer",
+          "transformers"
+        ],
+        "solution": "transformer"
+      },
+      "U": {
+        "answers": [
+          "underfitting"
+        ],
+        "solution": "underfitting"
+      },
+      "V": {
+        "answers": [
+          "vector"
+        ],
+        "solution": "vector"
+      },
+      "W": {
+        "answers": [
+          "whisper"
+        ],
+        "solution": "Whisper"
+      },
+      "X": {
+        "answers": [
+          "context"
+        ],
+        "solution": "context"
+      },
+      "Y": {
+        "answers": [
+          "yolo"
+        ],
+        "solution": "YOLO"
+      },
+      "Z": {
+        "answers": [
+          "optimize",
+          "optimise"
+        ],
+        "solution": "optimize"
+      }
+    }
+  },
+  "ai-pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "agente",
+          "agentes"
+        ],
+        "solution": "agente"
+      },
+      "B": {
+        "answers": [
+          "backpropagation",
+          "retropropagacion"
+        ],
+        "solution": "backpropagation"
+      },
+      "C": {
+        "answers": [
+          "cuantizacion"
+        ],
+        "solution": "cuantización"
+      },
+      "D": {
+        "answers": [
+          "descenso"
+        ],
+        "solution": "descenso"
+      },
+      "E": {
+        "answers": [
+          "embedding",
+          "embeddings"
+        ],
+        "solution": "embedding"
+      },
+      "F": {
+        "answers": [
+          "finetuning"
+        ],
+        "solution": "fine-tuning"
+      },
+      "G": {
+        "answers": [
+          "gan",
+          "gans"
+        ],
+        "solution": "GAN"
+      },
+      "H": {
+        "answers": [
+          "hiperparametro",
+          "hiperparametros"
+        ],
+        "solution": "hiperparámetro"
+      },
+      "I": {
+        "answers": [
+          "inyeccion"
+        ],
+        "solution": "inyección"
+      },
+      "J": {
+        "answers": [
+          "jax"
+        ],
+        "solution": "JAX"
+      },
+      "K": {
+        "answers": [
+          "kv"
+        ],
+        "solution": "KV"
+      },
+      "L": {
+        "answers": [
+          "lora"
+        ],
+        "solution": "LoRA"
+      },
+      "M": {
+        "answers": [
+          "multimodal"
+        ],
+        "solution": "multimodal"
+      },
+      "N": {
+        "answers": [
+          "nlp",
+          "pln"
+        ],
+        "solution": "NLP"
+      },
+      "Ñ": {
+        "answers": [
+          "resena"
+        ],
+        "solution": "reseña"
+      },
+      "O": {
+        "answers": [
+          "ollama"
+        ],
+        "solution": "Ollama"
+      },
+      "P": {
+        "answers": [
+          "perceptron"
+        ],
+        "solution": "perceptrón"
+      },
+      "Q": {
+        "answers": [
+          "qlearning"
+        ],
+        "solution": "Q-learning"
+      },
+      "R": {
+        "answers": [
+          "rag"
+        ],
+        "solution": "RAG"
+      },
+      "S": {
+        "answers": [
+          "softmax"
+        ],
+        "solution": "softmax"
+      },
+      "T": {
+        "answers": [
+          "temperatura"
+        ],
+        "solution": "temperatura"
+      },
+      "U": {
+        "answers": [
+          "aumento"
+        ],
+        "solution": "aumento"
+      },
+      "V": {
+        "answers": [
+          "convolucional"
+        ],
+        "solution": "convolucional"
+      },
+      "W": {
+        "answers": [
+          "word2vec"
+        ],
+        "solution": "word2vec"
+      },
+      "X": {
+        "answers": [
+          "explicabilidad"
+        ],
+        "solution": "explicabilidad"
+      },
+      "Y": {
+        "answers": [
+          "ley"
+        ],
+        "solution": "ley"
+      },
+      "Z": {
+        "answers": [
+          "razonamiento"
+        ],
+        "solution": "razonamiento"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "agent",
+          "agents"
+        ],
+        "solution": "agent"
+      },
+      "B": {
+        "answers": [
+          "backpropagation",
+          "retropropagacio"
+        ],
+        "solution": "backpropagation"
+      },
+      "C": {
+        "answers": [
+          "convolucional"
+        ],
+        "solution": "convolucional"
+      },
+      "D": {
+        "answers": [
+          "descens"
+        ],
+        "solution": "descens"
+      },
+      "E": {
+        "answers": [
+          "embedding",
+          "embeddings"
+        ],
+        "solution": "embedding"
+      },
+      "F": {
+        "answers": [
+          "finetuning"
+        ],
+        "solution": "fine-tuning"
+      },
+      "G": {
+        "answers": [
+          "gan",
+          "gans"
+        ],
+        "solution": "GAN"
+      },
+      "H": {
+        "answers": [
+          "hiperparametre",
+          "hiperparametres"
+        ],
+        "solution": "hiperparàmetre"
+      },
+      "I": {
+        "answers": [
+          "injeccio"
+        ],
+        "solution": "injecció"
+      },
+      "J": {
+        "answers": [
+          "jax"
+        ],
+        "solution": "JAX"
+      },
+      "K": {
+        "answers": [
+          "kv"
+        ],
+        "solution": "KV"
+      },
+      "L": {
+        "answers": [
+          "lora"
+        ],
+        "solution": "LoRA"
+      },
+      "M": {
+        "answers": [
+          "multimodal"
+        ],
+        "solution": "multimodal"
+      },
+      "N": {
+        "answers": [
+          "nlp",
+          "pln"
+        ],
+        "solution": "NLP"
+      },
+      "O": {
+        "answers": [
+          "ollama"
+        ],
+        "solution": "Ollama"
+      },
+      "P": {
+        "answers": [
+          "perceptro"
+        ],
+        "solution": "perceptró"
+      },
+      "Q": {
+        "answers": [
+          "quantitzacio"
+        ],
+        "solution": "quantització"
+      },
+      "R": {
+        "answers": [
+          "rag"
+        ],
+        "solution": "RAG"
+      },
+      "S": {
+        "answers": [
+          "softmax"
+        ],
+        "solution": "softmax"
+      },
+      "T": {
+        "answers": [
+          "temperatura"
+        ],
+        "solution": "temperatura"
+      },
+      "U": {
+        "answers": [
+          "augment"
+        ],
+        "solution": "augment"
+      },
+      "V": {
+        "answers": [
+          "vectorial"
+        ],
+        "solution": "vectorial"
+      },
+      "W": {
+        "answers": [
+          "word2vec"
+        ],
+        "solution": "word2vec"
+      },
+      "X": {
+        "answers": [
+          "explicabilitat"
+        ],
+        "solution": "explicabilitat"
+      },
+      "Y": {
+        "answers": [
+          "yann"
+        ],
+        "solution": "Yann"
+      },
+      "Z": {
+        "answers": [
+          "regularitzacio"
+        ],
+        "solution": "regularització"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "agent",
+          "agents"
+        ],
+        "solution": "agent"
+      },
+      "B": {
+        "answers": [
+          "backpropagation"
+        ],
+        "solution": "backpropagation"
+      },
+      "C": {
+        "answers": [
+          "convolutional"
+        ],
+        "solution": "convolutional"
+      },
+      "D": {
+        "answers": [
+          "dropout"
+        ],
+        "solution": "dropout"
+      },
+      "E": {
+        "answers": [
+          "embedding",
+          "embeddings"
+        ],
+        "solution": "embedding"
+      },
+      "F": {
+        "answers": [
+          "finetuning"
+        ],
+        "solution": "fine-tuning"
+      },
+      "G": {
+        "answers": [
+          "gan",
+          "gans"
+        ],
+        "solution": "GAN"
+      },
+      "H": {
+        "answers": [
+          "hyperparameter",
+          "hyperparameters"
+        ],
+        "solution": "hyperparameter"
+      },
+      "I": {
+        "answers": [
+          "injection"
+        ],
+        "solution": "injection"
+      },
+      "J": {
+        "answers": [
+          "jax"
+        ],
+        "solution": "JAX"
+      },
+      "K": {
+        "answers": [
+          "kv"
+        ],
+        "solution": "KV"
+      },
+      "L": {
+        "answers": [
+          "lora"
+        ],
+        "solution": "LoRA"
+      },
+      "M": {
+        "answers": [
+          "multimodal"
+        ],
+        "solution": "multimodal"
+      },
+      "N": {
+        "answers": [
+          "nlp"
+        ],
+        "solution": "NLP"
+      },
+      "O": {
+        "answers": [
+          "ollama"
+        ],
+        "solution": "Ollama"
+      },
+      "P": {
+        "answers": [
+          "perceptron"
+        ],
+        "solution": "perceptron"
+      },
+      "Q": {
+        "answers": [
+          "quantization",
+          "quantisation"
+        ],
+        "solution": "quantization"
+      },
+      "R": {
+        "answers": [
+          "rag"
+        ],
+        "solution": "RAG"
+      },
+      "S": {
+        "answers": [
+          "softmax"
+        ],
+        "solution": "softmax"
+      },
+      "T": {
+        "answers": [
+          "temperature"
+        ],
+        "solution": "temperature"
+      },
+      "U": {
+        "answers": [
+          "augmentation"
+        ],
+        "solution": "augmentation"
+      },
+      "V": {
+        "answers": [
+          "vanishing"
+        ],
+        "solution": "vanishing"
+      },
+      "W": {
+        "answers": [
+          "word2vec"
+        ],
+        "solution": "word2vec"
+      },
+      "X": {
+        "answers": [
+          "explainability"
+        ],
+        "solution": "explainability"
+      },
+      "Y": {
+        "answers": [
+          "layer",
+          "layers"
+        ],
+        "solution": "layer"
+      },
+      "Z": {
+        "answers": [
+          "regularization",
+          "regularisation"
+        ],
+        "solution": "regularization"
+      }
+    }
+  },
+  "data-basics": {
+    "es": {
+      "A": {
+        "answers": [
+          "analisis"
+        ],
+        "solution": "análisis"
+      },
+      "B": {
+        "answers": [
+          "barras"
+        ],
+        "solution": "barras"
+      },
+      "C": {
+        "answers": [
+          "csv"
+        ],
+        "solution": "CSV"
+      },
+      "D": {
+        "answers": [
+          "dato"
+        ],
+        "solution": "dato"
+      },
+      "E": {
+        "answers": [
+          "excel"
+        ],
+        "solution": "Excel"
+      },
+      "F": {
+        "answers": [
+          "fila"
+        ],
+        "solution": "fila"
+      },
+      "G": {
+        "answers": [
+          "grafico"
+        ],
+        "solution": "gráfico"
+      },
+      "H": {
+        "answers": [
+          "hoja"
+        ],
+        "solution": "hoja"
+      },
+      "I": {
+        "answers": [
+          "informacion"
+        ],
+        "solution": "información"
+      },
+      "J": {
+        "answers": [
+          "conjunto"
+        ],
+        "solution": "conjunto"
+      },
+      "K": {
+        "answers": [
+          "kpi"
+        ],
+        "solution": "KPI"
+      },
+      "L": {
+        "answers": [
+          "limpieza"
+        ],
+        "solution": "limpieza"
+      },
+      "M": {
+        "answers": [
+          "media",
+          "promedio"
+        ],
+        "solution": "media"
+      },
+      "N": {
+        "answers": [
+          "nulo",
+          "null"
+        ],
+        "solution": "nulo"
+      },
+      "Ñ": {
+        "answers": [
+          "ano"
+        ],
+        "solution": "año"
+      },
+      "O": {
+        "answers": [
+          "outlier",
+          "atipico"
+        ],
+        "solution": "outlier"
+      },
+      "P": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Q": {
+        "answers": [
+          "quesitos",
+          "queso"
+        ],
+        "solution": "quesitos"
+      },
+      "R": {
+        "answers": [
+          "rango"
+        ],
+        "solution": "rango"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "tendencia"
+        ],
+        "solution": "tendencia"
+      },
+      "U": {
+        "answers": [
+          "columna"
+        ],
+        "solution": "columna"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "powerbi",
+          "power"
+        ],
+        "solution": "Power BI"
+      },
+      "X": {
+        "answers": [
+          "maximo"
+        ],
+        "solution": "máximo"
+      },
+      "Y": {
+        "answers": [
+          "leyenda"
+        ],
+        "solution": "leyenda"
+      },
+      "Z": {
+        "answers": [
+          "visualizar"
+        ],
+        "solution": "visualizar"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "analisi"
+        ],
+        "solution": "anàlisi"
+      },
+      "B": {
+        "answers": [
+          "barres"
+        ],
+        "solution": "barres"
+      },
+      "C": {
+        "answers": [
+          "csv"
+        ],
+        "solution": "CSV"
+      },
+      "D": {
+        "answers": [
+          "dada"
+        ],
+        "solution": "dada"
+      },
+      "E": {
+        "answers": [
+          "excel"
+        ],
+        "solution": "Excel"
+      },
+      "F": {
+        "answers": [
+          "full"
+        ],
+        "solution": "full"
+      },
+      "G": {
+        "answers": [
+          "grafic"
+        ],
+        "solution": "gràfic"
+      },
+      "H": {
+        "answers": [
+          "hipotesi"
+        ],
+        "solution": "hipòtesi"
+      },
+      "I": {
+        "answers": [
+          "informacio"
+        ],
+        "solution": "informació"
+      },
+      "J": {
+        "answers": [
+          "conjunt"
+        ],
+        "solution": "conjunt"
+      },
+      "K": {
+        "answers": [
+          "kpi"
+        ],
+        "solution": "KPI"
+      },
+      "L": {
+        "answers": [
+          "linia",
+          "linies"
+        ],
+        "solution": "línia"
+      },
+      "M": {
+        "answers": [
+          "mitjana"
+        ],
+        "solution": "mitjana"
+      },
+      "N": {
+        "answers": [
+          "neteja"
+        ],
+        "solution": "neteja"
+      },
+      "O": {
+        "answers": [
+          "outlier",
+          "atipic"
+        ],
+        "solution": "outlier"
+      },
+      "P": {
+        "answers": [
+          "percentatge"
+        ],
+        "solution": "percentatge"
+      },
+      "Q": {
+        "answers": [
+          "enquesta"
+        ],
+        "solution": "enquesta"
+      },
+      "R": {
+        "answers": [
+          "registre"
+        ],
+        "solution": "registre"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "tendencia"
+        ],
+        "solution": "tendència"
+      },
+      "U": {
+        "answers": [
+          "columna"
+        ],
+        "solution": "columna"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "powerbi",
+          "power"
+        ],
+        "solution": "Power BI"
+      },
+      "X": {
+        "answers": [
+          "maxim"
+        ],
+        "solution": "màxim"
+      },
+      "Y": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Z": {
+        "answers": [
+          "visualitzar"
+        ],
+        "solution": "visualitzar"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "analysis"
+        ],
+        "solution": "analysis"
+      },
+      "B": {
+        "answers": [
+          "bar"
+        ],
+        "solution": "bar"
+      },
+      "C": {
+        "answers": [
+          "csv"
+        ],
+        "solution": "CSV"
+      },
+      "D": {
+        "answers": [
+          "dashboard"
+        ],
+        "solution": "dashboard"
+      },
+      "E": {
+        "answers": [
+          "excel"
+        ],
+        "solution": "Excel"
+      },
+      "F": {
+        "answers": [
+          "formula"
+        ],
+        "solution": "formula"
+      },
+      "G": {
+        "answers": [
+          "graph",
+          "chart"
+        ],
+        "solution": "graph"
+      },
+      "H": {
+        "answers": [
+          "hypothesis"
+        ],
+        "solution": "hypothesis"
+      },
+      "I": {
+        "answers": [
+          "information"
+        ],
+        "solution": "information"
+      },
+      "J": {
+        "answers": [
+          "jupyter"
+        ],
+        "solution": "Jupyter"
+      },
+      "K": {
+        "answers": [
+          "kpi"
+        ],
+        "solution": "KPI"
+      },
+      "L": {
+        "answers": [
+          "line"
+        ],
+        "solution": "line"
+      },
+      "M": {
+        "answers": [
+          "mean",
+          "average"
+        ],
+        "solution": "mean"
+      },
+      "N": {
+        "answers": [
+          "null"
+        ],
+        "solution": "null"
+      },
+      "O": {
+        "answers": [
+          "outlier"
+        ],
+        "solution": "outlier"
+      },
+      "P": {
+        "answers": [
+          "python"
+        ],
+        "solution": "Python"
+      },
+      "Q": {
+        "answers": [
+          "frequency"
+        ],
+        "solution": "frequency"
+      },
+      "R": {
+        "answers": [
+          "row"
+        ],
+        "solution": "row"
+      },
+      "S": {
+        "answers": [
+          "sql"
+        ],
+        "solution": "SQL"
+      },
+      "T": {
+        "answers": [
+          "trend"
+        ],
+        "solution": "trend"
+      },
+      "U": {
+        "answers": [
+          "column"
+        ],
+        "solution": "column"
+      },
+      "V": {
+        "answers": [
+          "variable"
+        ],
+        "solution": "variable"
+      },
+      "W": {
+        "answers": [
+          "powerbi",
+          "power"
+        ],
+        "solution": "Power BI"
+      },
+      "X": {
+        "answers": [
+          "maximum",
+          "max"
+        ],
+        "solution": "maximum"
+      },
+      "Y": {
+        "answers": [
+          "survey"
+        ],
+        "solution": "survey"
+      },
+      "Z": {
+        "answers": [
+          "visualize",
+          "visualise"
+        ],
+        "solution": "visualize"
+      }
+    }
+  },
+  "data-junior": {
+    "es": {
+      "A": {
+        "answers": [
+          "agregacion"
+        ],
+        "solution": "agregación"
+      },
+      "B": {
+        "answers": [
+          "bigdata"
+        ],
+        "solution": "big data"
+      },
+      "C": {
+        "answers": [
+          "correlacion"
+        ],
+        "solution": "correlación"
+      },
+      "D": {
+        "answers": [
+          "dashboard",
+          "cuadrodemando"
+        ],
+        "solution": "dashboard"
+      },
+      "E": {
+        "answers": [
+          "etl"
+        ],
+        "solution": "ETL"
+      },
+      "F": {
+        "answers": [
+          "filtrar"
+        ],
+        "solution": "filtrar"
+      },
+      "G": {
+        "answers": [
+          "groupby"
+        ],
+        "solution": "GROUP BY"
+      },
+      "H": {
+        "answers": [
+          "histograma"
+        ],
+        "solution": "histograma"
+      },
+      "I": {
+        "answers": [
+          "insight"
+        ],
+        "solution": "insight"
+      },
+      "J": {
+        "answers": [
+          "join"
+        ],
+        "solution": "JOIN"
+      },
+      "K": {
+        "answers": [
+          "kaggle"
+        ],
+        "solution": "Kaggle"
+      },
+      "L": {
+        "answers": [
+          "lago"
+        ],
+        "solution": "lago"
+      },
+      "M": {
+        "answers": [
+          "mediana"
+        ],
+        "solution": "mediana"
+      },
+      "N": {
+        "answers": [
+          "notebook",
+          "cuaderno"
+        ],
+        "solution": "notebook"
+      },
+      "Ñ": {
+        "answers": [
+          "campana"
+        ],
+        "solution": "campaña"
+      },
+      "O": {
+        "answers": [
+          "observacion"
+        ],
+        "solution": "observación"
+      },
+      "P": {
+        "answers": [
+          "pandas"
+        ],
+        "solution": "pandas"
+      },
+      "Q": {
+        "answers": [
+          "esquema"
+        ],
+        "solution": "esquema"
+      },
+      "R": {
+        "answers": [
+          "r"
+        ],
+        "solution": "R"
+      },
+      "S": {
+        "answers": [
+          "scraping",
+          "webscraping"
+        ],
+        "solution": "scraping"
+      },
+      "T": {
+        "answers": [
+          "tableau"
+        ],
+        "solution": "Tableau"
+      },
+      "U": {
+        "answers": [
+          "cuartil",
+          "cuartiles"
+        ],
+        "solution": "cuartil"
+      },
+      "V": {
+        "answers": [
+          "varianza"
+        ],
+        "solution": "varianza"
+      },
+      "W": {
+        "answers": [
+          "warehouse",
+          "datawarehouse"
+        ],
+        "solution": "warehouse"
+      },
+      "X": {
+        "answers": [
+          "extraccion"
+        ],
+        "solution": "extracción"
+      },
+      "Y": {
+        "answers": [
+          "ayuntamiento"
+        ],
+        "solution": "ayuntamiento"
+      },
+      "Z": {
+        "answers": [
+          "cruzar"
+        ],
+        "solution": "cruzar"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "agregacio"
+        ],
+        "solution": "agregació"
+      },
+      "B": {
+        "answers": [
+          "bigdata"
+        ],
+        "solution": "big data"
+      },
+      "C": {
+        "answers": [
+          "correlacio"
+        ],
+        "solution": "correlació"
+      },
+      "D": {
+        "answers": [
+          "dashboard",
+          "quadredecomandament"
+        ],
+        "solution": "dashboard"
+      },
+      "E": {
+        "answers": [
+          "etl"
+        ],
+        "solution": "ETL"
+      },
+      "F": {
+        "answers": [
+          "filtrar"
+        ],
+        "solution": "filtrar"
+      },
+      "G": {
+        "answers": [
+          "groupby"
+        ],
+        "solution": "GROUP BY"
+      },
+      "H": {
+        "answers": [
+          "histograma"
+        ],
+        "solution": "histograma"
+      },
+      "I": {
+        "answers": [
+          "insight"
+        ],
+        "solution": "insight"
+      },
+      "J": {
+        "answers": [
+          "join"
+        ],
+        "solution": "JOIN"
+      },
+      "K": {
+        "answers": [
+          "kaggle"
+        ],
+        "solution": "Kaggle"
+      },
+      "L": {
+        "answers": [
+          "llac"
+        ],
+        "solution": "llac"
+      },
+      "M": {
+        "answers": [
+          "mediana"
+        ],
+        "solution": "mediana"
+      },
+      "N": {
+        "answers": [
+          "notebook",
+          "quadern"
+        ],
+        "solution": "notebook"
+      },
+      "O": {
+        "answers": [
+          "observacio"
+        ],
+        "solution": "observació"
+      },
+      "P": {
+        "answers": [
+          "pandas"
+        ],
+        "solution": "pandas"
+      },
+      "Q": {
+        "answers": [
+          "esquema"
+        ],
+        "solution": "esquema"
+      },
+      "R": {
+        "answers": [
+          "r"
+        ],
+        "solution": "R"
+      },
+      "S": {
+        "answers": [
+          "scraping",
+          "webscraping"
+        ],
+        "solution": "scraping"
+      },
+      "T": {
+        "answers": [
+          "tableau"
+        ],
+        "solution": "Tableau"
+      },
+      "U": {
+        "answers": [
+          "quartil",
+          "quartils"
+        ],
+        "solution": "quartil"
+      },
+      "V": {
+        "answers": [
+          "variancia"
+        ],
+        "solution": "variància"
+      },
+      "W": {
+        "answers": [
+          "warehouse",
+          "datawarehouse"
+        ],
+        "solution": "warehouse"
+      },
+      "X": {
+        "answers": [
+          "extraccio"
+        ],
+        "solution": "extracció"
+      },
+      "Y": {
+        "answers": [
+          "analytics"
+        ],
+        "solution": "Analytics"
+      },
+      "Z": {
+        "answers": [
+          "sintetitzar"
+        ],
+        "solution": "sintetitzar"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "aggregation"
+        ],
+        "solution": "aggregation"
+      },
+      "B": {
+        "answers": [
+          "bigdata"
+        ],
+        "solution": "big data"
+      },
+      "C": {
+        "answers": [
+          "correlation"
+        ],
+        "solution": "correlation"
+      },
+      "D": {
+        "answers": [
+          "dataframe"
+        ],
+        "solution": "DataFrame"
+      },
+      "E": {
+        "answers": [
+          "etl"
+        ],
+        "solution": "ETL"
+      },
+      "F": {
+        "answers": [
+          "funnel"
+        ],
+        "solution": "funnel"
+      },
+      "G": {
+        "answers": [
+          "groupby"
+        ],
+        "solution": "GROUP BY"
+      },
+      "H": {
+        "answers": [
+          "histogram"
+        ],
+        "solution": "histogram"
+      },
+      "I": {
+        "answers": [
+          "insight"
+        ],
+        "solution": "insight"
+      },
+      "J": {
+        "answers": [
+          "join"
+        ],
+        "solution": "JOIN"
+      },
+      "K": {
+        "answers": [
+          "kaggle"
+        ],
+        "solution": "Kaggle"
+      },
+      "L": {
+        "answers": [
+          "lake",
+          "datalake"
+        ],
+        "solution": "lake"
+      },
+      "M": {
+        "answers": [
+          "median"
+        ],
+        "solution": "median"
+      },
+      "N": {
+        "answers": [
+          "notebook"
+        ],
+        "solution": "notebook"
+      },
+      "O": {
+        "answers": [
+          "observation"
+        ],
+        "solution": "observation"
+      },
+      "P": {
+        "answers": [
+          "pandas"
+        ],
+        "solution": "pandas"
+      },
+      "Q": {
+        "answers": [
+          "quartile",
+          "quartiles"
+        ],
+        "solution": "quartile"
+      },
+      "R": {
+        "answers": [
+          "r"
+        ],
+        "solution": "R"
+      },
+      "S": {
+        "answers": [
+          "scraping",
+          "webscraping"
+        ],
+        "solution": "scraping"
+      },
+      "T": {
+        "answers": [
+          "tableau"
+        ],
+        "solution": "Tableau"
+      },
+      "U": {
+        "answers": [
+          "unstructured"
+        ],
+        "solution": "unstructured"
+      },
+      "V": {
+        "answers": [
+          "variance"
+        ],
+        "solution": "variance"
+      },
+      "W": {
+        "answers": [
+          "warehouse",
+          "datawarehouse"
+        ],
+        "solution": "warehouse"
+      },
+      "X": {
+        "answers": [
+          "extraction"
+        ],
+        "solution": "extraction"
+      },
+      "Y": {
+        "answers": [
+          "analytics"
+        ],
+        "solution": "Analytics"
+      },
+      "Z": {
+        "answers": [
+          "summarize",
+          "summarise"
+        ],
+        "solution": "summarize"
+      }
+    }
+  },
+  "data-pro": {
+    "es": {
+      "A": {
+        "answers": [
+          "ab"
+        ],
+        "solution": "A/B"
+      },
+      "B": {
+        "answers": [
+          "bayes"
+        ],
+        "solution": "Bayes"
+      },
+      "C": {
+        "answers": [
+          "clustering"
+        ],
+        "solution": "clustering"
+      },
+      "D": {
+        "answers": [
+          "desviacion"
+        ],
+        "solution": "desviación"
+      },
+      "E": {
+        "answers": [
+          "estacionalidad"
+        ],
+        "solution": "estacionalidad"
+      },
+      "F": {
+        "answers": [
+          "feature",
+          "features"
+        ],
+        "solution": "feature"
+      },
+      "G": {
+        "answers": [
+          "gobierno",
+          "gobernanza"
+        ],
+        "solution": "gobierno"
+      },
+      "H": {
+        "answers": [
+          "hadoop"
+        ],
+        "solution": "Hadoop"
+      },
+      "I": {
+        "answers": [
+          "imputacion"
+        ],
+        "solution": "imputación"
+      },
+      "J": {
+        "answers": [
+          "jupyter"
+        ],
+        "solution": "Jupyter"
+      },
+      "K": {
+        "answers": [
+          "kmeans"
+        ],
+        "solution": "k-means"
+      },
+      "L": {
+        "answers": [
+          "linaje"
+        ],
+        "solution": "linaje"
+      },
+      "M": {
+        "answers": [
+          "muestreo"
+        ],
+        "solution": "muestreo"
+      },
+      "N": {
+        "answers": [
+          "normal"
+        ],
+        "solution": "normal"
+      },
+      "Ñ": {
+        "answers": [
+          "senal"
+        ],
+        "solution": "señal"
+      },
+      "O": {
+        "answers": [
+          "olap"
+        ],
+        "solution": "OLAP"
+      },
+      "P": {
+        "answers": [
+          "parquet"
+        ],
+        "solution": "Parquet"
+      },
+      "Q": {
+        "answers": [
+          "qlik"
+        ],
+        "solution": "Qlik"
+      },
+      "R": {
+        "answers": [
+          "regresion"
+        ],
+        "solution": "regresión"
+      },
+      "S": {
+        "answers": [
+          "spark"
+        ],
+        "solution": "Spark"
+      },
+      "T": {
+        "answers": [
+          "temporal"
+        ],
+        "solution": "temporal"
+      },
+      "U": {
+        "answers": [
+          "cubo",
+          "cubos"
+        ],
+        "solution": "cubo"
+      },
+      "V": {
+        "answers": [
+          "volumen"
+        ],
+        "solution": "volumen"
+      },
+      "W": {
+        "answers": [
+          "wrangling",
+          "datawrangling"
+        ],
+        "solution": "wrangling"
+      },
+      "X": {
+        "answers": [
+          "extrapolar"
+        ],
+        "solution": "extrapolar"
+      },
+      "Y": {
+        "answers": [
+          "pyspark"
+        ],
+        "solution": "PySpark"
+      },
+      "Z": {
+        "answers": [
+          "zscore",
+          "puntuacionz"
+        ],
+        "solution": "z-score"
+      }
+    },
+    "ca": {
+      "A": {
+        "answers": [
+          "ab"
+        ],
+        "solution": "A/B"
+      },
+      "B": {
+        "answers": [
+          "bayes"
+        ],
+        "solution": "Bayes"
+      },
+      "C": {
+        "answers": [
+          "clustering"
+        ],
+        "solution": "clustering"
+      },
+      "D": {
+        "answers": [
+          "desviacio"
+        ],
+        "solution": "desviació"
+      },
+      "E": {
+        "answers": [
+          "estacionalitat"
+        ],
+        "solution": "estacionalitat"
+      },
+      "F": {
+        "answers": [
+          "feature",
+          "features"
+        ],
+        "solution": "feature"
+      },
+      "G": {
+        "answers": [
+          "governanca",
+          "govern"
+        ],
+        "solution": "governança"
+      },
+      "H": {
+        "answers": [
+          "hadoop"
+        ],
+        "solution": "Hadoop"
+      },
+      "I": {
+        "answers": [
+          "imputacio"
+        ],
+        "solution": "imputació"
+      },
+      "J": {
+        "answers": [
+          "jupyter"
+        ],
+        "solution": "Jupyter"
+      },
+      "K": {
+        "answers": [
+          "kmeans"
+        ],
+        "solution": "k-means"
+      },
+      "L": {
+        "answers": [
+          "llinatge"
+        ],
+        "solution": "llinatge"
+      },
+      "M": {
+        "answers": [
+          "mostreig"
+        ],
+        "solution": "mostreig"
+      },
+      "N": {
+        "answers": [
+          "normal"
+        ],
+        "solution": "normal"
+      },
+      "O": {
+        "answers": [
+          "olap"
+        ],
+        "solution": "OLAP"
+      },
+      "P": {
+        "answers": [
+          "parquet"
+        ],
+        "solution": "Parquet"
+      },
+      "Q": {
+        "answers": [
+          "qlik"
+        ],
+        "solution": "Qlik"
+      },
+      "R": {
+        "answers": [
+          "regressio"
+        ],
+        "solution": "regressió"
+      },
+      "S": {
+        "answers": [
+          "spark"
+        ],
+        "solution": "Spark"
+      },
+      "T": {
+        "answers": [
+          "temporal"
+        ],
+        "solution": "temporal"
+      },
+      "U": {
+        "answers": [
+          "cub",
+          "cubs"
+        ],
+        "solution": "cub"
+      },
+      "V": {
+        "answers": [
+          "volum"
+        ],
+        "solution": "volum"
+      },
+      "W": {
+        "answers": [
+          "wrangling",
+          "datawrangling"
+        ],
+        "solution": "wrangling"
+      },
+      "X": {
+        "answers": [
+          "extrapolar"
+        ],
+        "solution": "extrapolar"
+      },
+      "Y": {
+        "answers": [
+          "pyspark"
+        ],
+        "solution": "PySpark"
+      },
+      "Z": {
+        "answers": [
+          "zscore",
+          "puntuacioz"
+        ],
+        "solution": "z-score"
+      }
+    },
+    "en": {
+      "A": {
+        "answers": [
+          "ab"
+        ],
+        "solution": "A/B"
+      },
+      "B": {
+        "answers": [
+          "bayes"
+        ],
+        "solution": "Bayes"
+      },
+      "C": {
+        "answers": [
+          "clustering"
+        ],
+        "solution": "clustering"
+      },
+      "D": {
+        "answers": [
+          "deviation"
+        ],
+        "solution": "deviation"
+      },
+      "E": {
+        "answers": [
+          "eda"
+        ],
+        "solution": "EDA"
+      },
+      "F": {
+        "answers": [
+          "feature",
+          "features"
+        ],
+        "solution": "feature"
+      },
+      "G": {
+        "answers": [
+          "governance"
+        ],
+        "solution": "governance"
+      },
+      "H": {
+        "answers": [
+          "hadoop"
+        ],
+        "solution": "Hadoop"
+      },
+      "I": {
+        "answers": [
+          "imputation"
+        ],
+        "solution": "imputation"
+      },
+      "J": {
+        "answers": [
+          "adjusted"
+        ],
+        "solution": "adjusted"
+      },
+      "K": {
+        "answers": [
+          "kmeans"
+        ],
+        "solution": "k-means"
+      },
+      "L": {
+        "answers": [
+          "lineage",
+          "datalineage"
+        ],
+        "solution": "lineage"
+      },
+      "M": {
+        "answers": [
+          "mapreduce"
+        ],
+        "solution": "MapReduce"
+      },
+      "N": {
+        "answers": [
+          "normal"
+        ],
+        "solution": "normal"
+      },
+      "O": {
+        "answers": [
+          "olap"
+        ],
+        "solution": "OLAP"
+      },
+      "P": {
+        "answers": [
+          "parquet"
+        ],
+        "solution": "Parquet"
+      },
+      "Q": {
+        "answers": [
+          "qlik"
+        ],
+        "solution": "Qlik"
+      },
+      "R": {
+        "answers": [
+          "regression"
+        ],
+        "solution": "regression"
+      },
+      "S": {
+        "answers": [
+          "spark"
+        ],
+        "solution": "Spark"
+      },
+      "T": {
+        "answers": [
+          "timeseries"
+        ],
+        "solution": "time series"
+      },
+      "U": {
+        "answers": [
+          "cube",
+          "cubes"
+        ],
+        "solution": "cube"
+      },
+      "V": {
+        "answers": [
+          "volume"
+        ],
+        "solution": "volume"
+      },
+      "W": {
+        "answers": [
+          "wrangling",
+          "datawrangling"
+        ],
+        "solution": "wrangling"
+      },
+      "X": {
+        "answers": [
+          "extrapolate"
+        ],
+        "solution": "extrapolate"
+      },
+      "Y": {
+        "answers": [
+          "pyspark"
+        ],
+        "solution": "PySpark"
+      },
+      "Z": {
+        "answers": [
+          "zscore"
+        ],
+        "solution": "z-score"
+      }
+    }
   }
 }
