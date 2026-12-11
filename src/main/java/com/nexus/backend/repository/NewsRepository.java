@@ -31,6 +31,14 @@ public interface NewsRepository extends JpaRepository<News, Long>, JpaSpecificat
 
     List<News> findBySourceAndExternalIdIsNotNull(String source);
 
+    @Query("select n.externalId from News n where (n.isActive = false or n.isActive is null) "
+            + "and n.createdAt < :before and n.externalId is not null")
+    List<String> findUnpublishedExternalIdsCreatedBefore(@Param("before") LocalDateTime before);
+
+    @Modifying
+    @Query("delete from News n where (n.isActive = false or n.isActive is null) and n.createdAt < :before")
+    int deleteUnpublishedCreatedBefore(@Param("before") LocalDateTime before);
+
     @Modifying
     @Query("update News n set n.imageUrl = null where n.source = :source and n.externalId is not null")
     int clearImportedImages(@Param("source") String source);

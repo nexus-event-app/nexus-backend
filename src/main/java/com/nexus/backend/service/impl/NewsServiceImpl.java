@@ -4,6 +4,7 @@ import com.nexus.backend.dto.request.CreateNewsRequest;
 import com.nexus.backend.dto.request.UpdateNewsRequest;
 import com.nexus.backend.dto.response.NewsResponse;
 import com.nexus.backend.dto.response.PageResponse;
+import com.nexus.backend.entity.ImportExclusion;
 import com.nexus.backend.entity.News;
 import com.nexus.backend.enums.NewsCategory;
 import com.nexus.backend.exception.ResourceNotFoundException;
@@ -16,17 +17,22 @@ import com.nexus.backend.service.NewsService;
 import com.nexus.backend.util.ContentLanguage;
 import com.nexus.backend.util.Pagination;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.domain.Page;
+import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.LocalDateTime;
 import java.util.List;
 
+@Slf4j
 @Service
 @RequiredArgsConstructor
 public class NewsServiceImpl implements NewsService {
 
     private static final String NOT_FOUND_MESSAGE = "error.news.notFound";
+    static final int KEEP_UNPUBLISHED_DAYS = 21;
 
     private final NewsRepository newsRepository;
     private final ImportExclusionRepository importExclusionRepository;
@@ -109,6 +115,20 @@ public class NewsServiceImpl implements NewsService {
         News news = findById(id);
         importExclusionRepository.excludeIfImported(news.getExternalId());
         newsRepository.delete(news);
+    }
+
+    @Scheduled(cron = "${app.news.cleanup-cron:0 50 4 * * *}")
+    @Transactional
+    public void deleteOldUnpublishedNews() {
+        LocalDateTime before = LocalDateTime.now().minusDays(KEEP_UNPUBLISHED_DAYS);
+        List<ImportExclusion> exclusions = newsRepository.findUnpublishedExternalIdsCreatedBefore(before).stream()
+                .map(ImportExclusion::new)
+                .toList();
+        importExclusionRepository.saveAll(exclusions);
+        int deleted = newsRepository.deleteUnpublishedCreatedBefore(before);
+        if (deleted > 0) {
+            log.info("Borradas {} noticias sin publicar de hace más de {} días", deleted, KEEP_UNPUBLISHED_DAYS);
+        }
     }
 
     private News findById(Long id) {
