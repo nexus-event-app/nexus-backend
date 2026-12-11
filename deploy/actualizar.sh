@@ -16,6 +16,7 @@ docker compose build backend
 docker compose build frontend
 docker compose up -d --remove-orphans
 docker image prune -f >/dev/null
+docker builder prune -f --filter until=72h >/dev/null
 
 echo "Esperando a que el backend arranque..."
 for _ in $(seq 1 60); do

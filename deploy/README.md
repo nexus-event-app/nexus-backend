@@ -13,7 +13,7 @@ guardan en el servidor y se quedan para la versión definitiva. Cada noche se ha
 | `Caddyfile`             | HTTPS automático para tu dominio (y `www.` lleva a la principal).                   |
 | `.env.example`          | Plantilla de la configuración. En el servidor se copia a `.env`, que nunca se sube. |
 | `preparar-servidor.sh`  | Se ejecuta una vez en un servidor nuevo: Docker, cortafuegos, código y secretos.    |
-| `actualizar.sh`         | Arranca la web la primera vez y la actualiza después (con copia previa).            |
+| `actualizar.sh`         | Arranca la web la primera vez y la actualiza después (con copia previa y limpieza). |
 | `copia-seguridad.sh`    | Copia de la base de datos y de las imágenes (cada noche a las 03:30, 14 días).      |
 
 ---
@@ -175,7 +175,7 @@ Todo desde el servidor (`ssh root@IP`), en la carpeta `deploy`:
 cd /opt/primercommit/nexus-backend/deploy
 ```
 
-- **Publicar cambios** subidos a `dev`: `./actualizar.sh` (hace copia antes).
+- **Publicar cambios** subidos a `dev`: `./actualizar.sh` (hace copia antes y, al terminar, borra la caché de compilación de más de 3 días para que no se llene el disco).
 - **Ver qué pasa** si algo falla: `docker compose logs --tail 100 backend` (o `frontend`, `caddy`, `db`).
 - **Estado de las piezas**: `docker compose ps`.
 - **Copia de seguridad manual**: `./copia-seguridad.sh`. Las copias están en `/opt/primercommit/copias`.
