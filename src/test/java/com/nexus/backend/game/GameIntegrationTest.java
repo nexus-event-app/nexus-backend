@@ -10,7 +10,6 @@ import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMock
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.ActiveProfiles;
-import org.springframework.test.context.TestPropertySource;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.request.MockHttpServletRequestBuilder;
 
@@ -29,7 +28,6 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @SpringBootTest
 @AutoConfigureMockMvc
 @ActiveProfiles("test")
-@TestPropertySource(properties = "app.game.published-themes=general,cyber")
 class GameIntegrationTest {
 
     private static final String RESULTS = "/api/game/results";
@@ -119,7 +117,7 @@ class GameIntegrationTest {
     @Test
     void rechazaNivelesIdiomasYRespuestasNoValidos() throws Exception {
         mvc.perform(grade("inventado", "es", Map.of())).andExpect(status().isBadRequest());
-        mvc.perform(grade("frontend-pro", "es", correctAnswers("frontend-pro", "es", 0)))
+        mvc.perform(grade("ai-pro", "es", correctAnswers("ai-pro", "es", 0)))
                 .andExpect(status().isBadRequest());
         mvc.perform(grade("basics", "fr", Map.of())).andExpect(status().isBadRequest());
         mvc.perform(grade("basics", "es", Map.of("A", "x".repeat(101)))).andExpect(status().isBadRequest());
