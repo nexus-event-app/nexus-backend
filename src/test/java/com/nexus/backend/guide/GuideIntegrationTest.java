@@ -180,7 +180,7 @@ class GuideIntegrationTest {
                 "advent-of-code-para-principiantes", "typescript-para-principiantes", "que-es-una-api",
                 "ciberseguridad-basica-para-principiantes", "portfolio-que-consigue-entrevistas",
                 "terminal-linux-para-principiantes", "pull-requests-y-revision-de-codigo",
-                "sql-para-principiantes"}) {
+                "sql-para-principiantes", "deploy-para-principiantes"}) {
             mvc.perform(get("/api/guides/" + slug))
                     .andExpect(jsonPath("$.content").value(containsString("## Preguntas frecuentes\n\n### ¿")));
             mvc.perform(get("/api/guides/" + slug).header("Accept-Language", "ca"))
